@@ -112,7 +112,7 @@ export const HOURS_LINK_SLUGS: string[] = [...HOURS_SLUGS, ...HOURS_STATIC_SLUGS
 export const HOURS_CHECKED_AT: { [slug: string]: string } = {
   ennavi: "2026年10月19日",
   "accel-factor": "2026年11月7日",
-  freenance: "2026年7月8日",
+  freenance: "2026年11月30日",
   paytoday: "2026年10月19日",
   "support-kinyu": "2026年11月28日",
   paytner: "2026年10月28日",
