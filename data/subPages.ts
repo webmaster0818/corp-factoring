@@ -17,6 +17,8 @@ export function parseRate(text: string): { min?: number; max?: number; flat?: bo
   if (range) return { min: Number(range[1]), max: Number(range[2]) };
   const lower = t.match(/^(\d+(?:\.\d+)?)%\s*〜/);
   if (lower) return { min: Number(lower[1]) };
+  const single = t.match(/^(\d+(?:\.\d+)?)%(?!\s*〜)/); // 「10%（料金目安）」のような単一の値（2026-11-30 GoodPlus。該当はこの1社のみ）
+  if (single) return { min: Number(single[1]), max: Number(single[1]) };
   return {};
 }
 
