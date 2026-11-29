@@ -87,7 +87,7 @@ const tokyo: AreaCompanyEntry[] = [
   { slug: "kaisoku", offices: [{ label: "本社住所（運営会社 サンドボックス株式会社）", address: "〒171-0022 東京都豊島区南池袋2-19-4 南池袋ビル", group: "head", sourceUrl: "https://kai-soku.jp/company/" }] },
   { slug: "olta", offices: [{ label: "住所", address: "〒107-6004 東京都港区赤坂1-12-32 アーク森ビル 4F", group: "head", sourceUrl: "https://corp.olta.co.jp/about" }] },
   { slug: "gmo-btob-hayabarai", offices: [{ label: "フクラスオフィス（本社）", address: "〒150-0043 東京都渋谷区道玄坂1-2-3 渋谷フクラス（総合受付15階）", group: "head", sourceUrl: "https://www.gmo-pg.com/corp/company/" }], note: "提供会社 GMOペイメントゲートウェイの所在地" },
-  { slug: "goodplus", offices: [{ label: "住所", address: "〒169-0075 東京都新宿区高田馬場1丁目29-20 6F", group: "head", sourceUrl: "https://goodplus-service.co.jp/profile/" }] },
+  { slug: "goodplus", offices: [{ label: "住所", address: "〒169-0075 東京都新宿区高田馬場1丁目29-20 6F", group: "head", sourceUrl: "https://goodplus-service.co.jp/company/" }] },
   { slug: "next-one", offices: [{ label: "本社", address: "〒101-0047 東京都千代田区内神田3-24-4 9STAGEkanda 6F", group: "head", sourceUrl: "https://next1-one.jp/company.php" }] },
   { slug: "kkt", offices: [{ label: "所在地", address: "〒160-0004 東京都新宿区四谷1-18-6 四谷プラザビル7F", group: "head", sourceUrl: "https://kkt-inc.co.jp/about-company/" }] },
   { slug: "coolpay", offices: [{ label: "所在地（運営会社 株式会社エムライズ）", address: "〒143-0023 東京都大田区山王2-1-8-1003", group: "head", sourceUrl: "https://coolpay.jp/" }] },

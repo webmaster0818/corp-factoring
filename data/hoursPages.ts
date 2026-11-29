@@ -147,7 +147,7 @@ export const HOURS_CHECKED_AT: { [slug: string]: string } = {
   "kaisoku": "2026年11月1日",
   "olta": "2026年11月22日",
   "gmo-btob-hayabarai": "2026年11月1日",
-  "goodplus": "2026年11月1日",
+  "goodplus": "2026年11月30日",
   "next-one": "2026年11月1日",
   "kkt": "2026年11月1日",
   "factoring-zero": "2026年11月1日",
