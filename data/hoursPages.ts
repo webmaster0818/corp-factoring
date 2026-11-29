@@ -135,7 +135,7 @@ export const HOURS_CHECKED_AT: { [slug: string]: string } = {
   "invoice-factor": "2026年11月1日",
   "safe-trust": "2026年11月1日",
   "ace-trust": "2026年11月1日",
-  "msfj": "2026年11月1日",
+  "msfj": "2026年11月29日",
   "levanta": "2026年11月1日",
   "trust-gateway": "2026年11月1日",
   "bion": "2026年11月22日",
