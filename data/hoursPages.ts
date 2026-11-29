@@ -154,7 +154,7 @@ export const HOURS_CHECKED_AT: { [slug: string]: string } = {
   "nishinihon-factor": "2026年11月30日",
   "jigyoshikin-agent": "2026年11月1日",
   // ▼ 2026年11月3日 追加分（新規掲載4社・各社公式サイトで確認）
-  "escom": "2026年11月3日",
+  "escom": "2026年11月30日",
   "wit": "2026年11月24日",
   "kensetsukun": "2026年11月25日",
   "factors": "2026年11月25日",
