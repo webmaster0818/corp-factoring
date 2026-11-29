@@ -460,7 +460,7 @@ export const conditionFacts: { [slug: string]: Partial<Record<ConditionFactKey, 
     kaigo: {"value": "可", "source": "https://three-trust.co.jp/nursing-care-factoring/", "checkedAt": "2026年11月1日", "quote": "介護報酬ファクタリングとは、介護事業者様が国民健康保険団体連合会（国保連）に対して有する介護報酬債権を、スリートラストが買い取ります。", "note": "運営会社スリートラストのコーポレートサイトの事業紹介。サービスサイトの対応業種にも「介護事業」。手数料・入金日数の記載なし"},
   },
   "nishinihon-factor": {
-    donichi: {"value": "不可", "source": "https://nishinihonfactor.jp/admin/", "checkedAt": "2026年11月1日", "quote": "営業時間 平日9：00～18：00 土日・祝休み（メール：24時間対応）", "note": "Webは24時間受付"},
+    donichi: {"value": "不可", "source": "https://nishinihonfactor-kansai.jp/", "checkedAt": "2026年11月30日", "quote": "営業時間 平日9：00～18：00 土日・祝休み（メール：24時間対応）", "note": "Webは24時間受付"},
     nisha: {"value": "可", "source": "https://nishinihonfactor.jp/", "checkedAt": "2026年11月1日", "quote": "西日本ファクターでは、お客さまと当社のみとなる2社間のファクタリングもご用意しております。"},
     sansha: {"value": "可", "source": "https://nishinihonfactor.jp/", "checkedAt": "2026年11月1日", "quote": "3社間ファクタリング 弊社、お客様、売掛先の3社間での契約になります。"},
     kessansho: {"value": "不可", "source": "https://nishinihonfactor.jp/", "checkedAt": "2026年11月1日", "quote": "決算書 確定申告書 決算書や確定申告書のような会社の業績が確認できる資料を二期分ご用意下さい。"},

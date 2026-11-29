@@ -151,7 +151,7 @@ export const HOURS_CHECKED_AT: { [slug: string]: string } = {
   "next-one": "2026年11月1日",
   "kkt": "2026年11月1日",
   "factoring-zero": "2026年11月1日",
-  "nishinihon-factor": "2026年11月1日",
+  "nishinihon-factor": "2026年11月30日",
   "jigyoshikin-agent": "2026年11月1日",
   // ▼ 2026年11月3日 追加分（新規掲載4社・各社公式サイトで確認）
   "escom": "2026年11月3日",
