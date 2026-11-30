@@ -259,7 +259,7 @@
 | [GoodPlus](/companies/goodplus/) | 法人・個人事業主（設立間もない場合も可） | 5%〜15% | 最短90分 | 2026年11月1日 |
 | [スリーエス](/companies/three-s/) | 法人・個人（起業して間もない場合も可） | 非公示 | 最短即日 | 2026年11月10日 |
 
-確認日は各社の公式サイトで確認した日です。対象の表示は申込みの対象を示すもので、審査に通ることを示すものではありません。一方、[レバンタ](/companies/levanta/)は公式に「新設法人は取り扱えない場合あり」と記載しています（2026年10月31日確認）。開業直後の請求書は金額が小さいことも多く、利用可能額の下限が1万円からの会社もあります（例：[FREENANCE](/companies/freenance/)・[ペイトナー](/companies/paytner/)・[ラボル](/companies/labol/)。一覧は[個人事業主の資金調達と融資](/articles/article-kojin-shikin-chotatsu/)）。新設法人の審査の考え方は[設立1年未満の新設法人の記事](/articles/article-factoring-shinsetsu-houjin/)をご覧ください。
+確認日は各社の公式サイトで確認した日です。対象の表示は申込みの対象を示すもので、審査に通ることを示すものではありません。一方、[レバンタ](/companies/levanta/)は公式に「新設法人は取り扱えない場合あり」と記載しています（2026年11月30日確認）。開業直後の請求書は金額が小さいことも多く、利用可能額の下限が1万円からの会社もあります（例：[FREENANCE](/companies/freenance/)・[ペイトナー](/companies/paytner/)・[ラボル](/companies/labol/)。一覧は[個人事業主の資金調達と融資](/articles/article-kojin-shikin-chotatsu/)）。新設法人の審査の考え方は[設立1年未満の新設法人の記事](/articles/article-factoring-shinsetsu-houjin/)をご覧ください。
 
 ---
 
