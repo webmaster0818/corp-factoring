@@ -372,6 +372,13 @@ const operatingHoursMap: { [slug: string]: CompanyOperatingHours } = {
 
 // 公式のアクセスページで確認した拠点（確認日 2026年10月18日）。登録がない会社は companyInfo.address の本社のみ表示する。
 const officesMap: { [slug: string]: { offices: CompanyOffice[]; note: string } } = {
+  "owl-keizai": {
+    offices: [
+      { name: "本社", address: "〒103-0027 東京都中央区日本橋2-2-3 RISHEビルUCF4階", tel: "03-6902-1815（ファクタリングのフリーダイヤル 0120-800-112）" },
+      { name: "豊島営業所", address: "〒170-0005 東京都豊島区南大塚1-60-20 天翔大塚駅前ビル3階" },
+    ],
+    note: "出典：株式会社アウル経済 公式「企業概要」（https://owl-economy.jp/about.php ・2026年12月1日確認）とファクタリングのLP（https://owl-economy.jp/lp04/）。豊島営業所の電話番号と、営業所ごとの来店の受付時間は公式サイトに記載がありません。面談はオンラインにも対応しています（公式LP）。",
+  },
   "top-management": {
     offices: [
       { name: "本社", address: "〒101-0044 東京都千代田区鍛冶町1-4-3竹内ビル2F", tel: "03-3526-2005（フリーダイヤル 0120-36-2005）" },

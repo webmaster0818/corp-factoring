@@ -898,6 +898,15 @@ export default function CompanyPage({
           </CardHeader>
           <CardContent className="pt-6">
             <div className="space-y-4">
+              {/* 会社ごとの項目（companyLead.recommendFor。公式確認値ベース・指定した会社のみ） */}
+              {lead?.recommendFor?.map((r, i) => (
+                <div key={`rf-${i}`} className="flex items-start gap-4 bg-gray-50 p-5 rounded-md border border-gray-200">
+                  <div>
+                    <h3 className="font-bold text-gray-900 mb-2 text-lg">{r.title}</h3>
+                    <p className="text-gray-600 leading-relaxed">{r.body}</p>
+                  </div>
+                </div>
+              ))}
               {company.category.includes("即日") && (
                 <div className="flex items-start gap-4 bg-gray-50 p-5 rounded-md border border-gray-200">
                   <span className="text-3xl"></span>
