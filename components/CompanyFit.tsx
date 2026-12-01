@@ -75,7 +75,7 @@ export function CompanyCompareTable({ slug }: { slug: string }) {
   );
 }
 
-export function CompanyNotFor({ slug }: { slug: string }) {
+export function CompanyNotFor({ slug, extra }: { slug: string; extra?: { who: string; why: string }[] }) {
   const row = feeIndex.find((r) => r.slug === slug);
   if (!row) return null;
   const items: { who: string; why: string }[] = [];
@@ -86,6 +86,8 @@ export function CompanyNotFor({ slug }: { slug: string }) {
   if (!sameDay(row)) items.push({ who: "申込の当日中に入金が必要な方", why: `最短入金の公式表示：${row.speed}` });
   if (!/^可/.test(row.online)) items.push({ who: "来店・面談なしで契約まで済ませたい方", why: `オンライン完結の公式表示：${row.online}` });
   if (parseRate(row.fee2).min === undefined && !isNotOffered(row.fee2)) items.push({ who: "申込前に手数料率を確かめてから比べたい方", why: `2社間の公式表示：${row.fee2}` });
+  // 会社ごとの追加項目（companyLead.notFor。公式確認値・出典つき・指定した会社のみ）
+  for (const e of extra ?? []) if (!items.some((it) => it.who === e.who)) items.push(e);
   if (items.length === 0) return null;
   return (
     <section id="not-for" className="mb-12 scroll-mt-4">

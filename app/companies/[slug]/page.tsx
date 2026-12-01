@@ -952,7 +952,7 @@ export default function CompanyPage({
         </Card>
 
         {/* 合わない可能性がある方（公式表示から機械的に作る・P0-4） */}
-        <CompanyNotFor slug={slug} />
+        <CompanyNotFor slug={slug} extra={lead?.notFor} />
 
         {/* 強み */}
         <section className="mb-12">
