@@ -118,6 +118,7 @@ export const factoringCompanies: FactoringCompany[] = [
     },
     requiredDocuments: ["請求書", "通帳"],
     url: "https://ququmo.net/",
+    a8Html: "<a href=\"https://px.a8.net/svt/ejp?a8mat=4B650J+57JSTM+4JGG+BWVTE\" rel=\"nofollow\">QuQuMo online（公式サイト）</a> <img border=\"0\" width=\"1\" height=\"1\" src=\"https://www18.a8.net/0.gif?a8mat=4B650J+57JSTM+4JGG+BWVTE\" alt=\"\">",
     category: ["総合", "手数料安い", "即日"]
   },
   {
@@ -2249,6 +2250,7 @@ export const factoringCompanies: FactoringCompany[] = [
     },
     requiredDocuments: ["売却希望の請求書", "代表者の身分証明書（顔写真付き）", "預金通帳・当座勘定照合表（過去6ヶ月分）", "決算書（直近1期分。個人事業主は確定申告書）", "その他成因資料（基本契約書・発注書・納品書・支払い通知書など）"],
     url: "https://jbl.tokyo/",
+    a8Html: "<a href=\"https://px.a8.net/svt/ejp?a8mat=4B650J+4HY5T6+4V1O+5YJRM\" rel=\"nofollow\">最短2時間で資金化が可能となったWEB完結の売掛金買取サービス！【売掛金PAY】</a> <img border=\"0\" width=\"1\" height=\"1\" src=\"https://www13.a8.net/0.gif?a8mat=4B650J+4HY5T6+4V1O+5YJRM\" alt=\"\">",
     category: ["即日", "個人事業主"]
   }
 ];
