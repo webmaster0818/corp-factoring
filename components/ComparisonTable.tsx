@@ -74,7 +74,9 @@ export function ComparisonTable({ companies }: ComparisonTableProps) {
                 </div>
               </TableCell>
               <TableCell className="text-center">
-                {company.personalSupport ? (
+                {company.personalUnstated ? (
+                  <span className="text-gray-600 text-xs">明記なし</span>
+                ) : company.personalSupport ? (
                   <span className="text-[#1B3A5C] font-bold" aria-label="対応">○</span>
                 ) : (
                   <span className="text-gray-400" aria-label="非対応">—</span>

@@ -934,7 +934,7 @@ export default function CompanyPage({
                 </div>
               )}
               {/* 旧「審査に不安がある方：審査が柔軟で、赤字決算や税金滞納がある場合でも…」は出典のない共通文のため削除（2026-10-28）。各社の審査の記載は公式の出典つきの個別データに限る */}
-              {company.personalSupport && (
+              {company.personalSupport && !company.personalUnstated && (
                 <div className="flex items-start gap-4 bg-blue-50 p-5 rounded-md border border-blue-100">
                   <span className="text-3xl"></span>
                   <div>

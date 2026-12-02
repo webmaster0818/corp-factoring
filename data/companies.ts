@@ -35,6 +35,7 @@ export interface FactoringCompany {
   amountText?: string; // 設定時は買取可能額をこの文字列で表示する（公式に記載がない場合など）
   personalSupport: boolean;
   personalNote?: string; // 設定時は個人事業主・フリーランスの可否の表示をこの文に置き換える（公式に条件の記載がある会社）
+  personalUnstated?: boolean; // true: 公式に個人事業主・フリーランスの明記がない（「事業主様向け」等）。比較表は「明記なし」、会社ページの「おすすめ」に個人事業主の項目を出さない
   features: string[];
   description: string;
   pros: string[];
@@ -540,6 +541,8 @@ export const factoringCompanies: FactoringCompany[] = [
     maxAmount: "",
     amountText: "公式に記載なし", // 下限・上限ともサービスサイト・利用規約・事業紹介に記載なし（2026年10月22日確認）
     personalSupport: true, // 事業紹介「事業主様向け」「請求書をお持ちで事業をしている方限定」。利用規約は利用者が法人の場合の条件を別に定める（2026年10月22日確認）
+    personalNote: "公式の対象の表記は「事業主様向け」「請求書をお持ちで事業をしている方限定」で、個人事業主・フリーランスの明記はありません（運営会社の事業紹介・2026年12月2日確認）",
+    personalUnstated: true, // 12/02 既定案：個人事業主の表示を公式「事業主様向け」に統一（change-corp.jp/service/・minnanofactoring.net・利用規約を12/02に再確認。個人事業主・フリーランスの語は0件）
     features: ["オンライン完結", "2社間限定", "独自のAI審査"],
     description: "登録から契約までWEBで完結し、土日祝でも最短60分で振り込まれます。毎日19時まで営業しています（運営会社の事業紹介・2026年12月1日確認）。",
     pros: [
@@ -562,7 +565,7 @@ export const factoringCompanies: FactoringCompany[] = [
     },
     requiredDocuments: ["公式に記載なし（決算書・事業計画は不要と運営会社の事業紹介に記載）"],
     url: "https://minnanofactoring.net/",
-    category: ["個人事業主", "即日"]
+    category: ["即日"] // 「個人事業主」バッジは公式に明記がないため外す（2026-12-02）
   },
   {
     id: 16,
