@@ -32,6 +32,7 @@ const NAME_ALIAS: { [slug: string]: string } = {
 // 営業時間を再確認したページは最終確認日も更新する
 const PAGE_UPDATED_OVERRIDE: { [slug: string]: [string, string] } = {
   pmg: ["2026年11月27日", "2026-11-27"],
+  "mf-earlypayment": ["2026年12月3日", "2026-12-03"],
   "be-trading": ["2026年10月29日", "2026-10-29"],
   paytner: ["2026年10月28日", "2026-10-28"],
   "support-kinyu": ["2026年11月28日", "2026-11-28"],
@@ -126,7 +127,9 @@ export default async function CompanyHoursPage({ params }: { params: Promise<{ s
   const checkedAt = HOURS_CHECKED_AT[slug] ?? "";
 
   // 公式表示から機械的に判定できる範囲だけを条件分岐に使う（推測で断定しない）
-  const is24h = /24時間|365日|常時/.test(h.weekdays);
+  // 毎日の利用不可時間（メンテナンス）を書いている会社は「時間帯を問わず可能」としない（mf-earlypayment・2026-12-03）
+  const hasMaintenance = /メンテナンス/.test(h.weekdays);
+  const is24h = /24時間|365日|常時/.test(h.weekdays) && !hasMaintenance;
   const weekendExplicit = Boolean(h.saturday || h.sunday || h.holidays);
   const cutoffDocumented = /\d{1,2}[:：]\d{2}まで|時までに|締切/.test(`${h.weekdays}${h.note ?? ""}`);
   const offHoursDocumented = /翌営業日|24時間|365日|常時受付/.test(`${h.weekdays}${h.note ?? ""}`);
@@ -171,6 +174,8 @@ export default async function CompanyHoursPage({ params }: { params: Promise<{ s
     ? `${speedLead}（${feeRow.speedCheckedAt ?? feeCheckedAt}確認）。受付時間は「${h.weekdays}」のため、${
         is24h
           ? "オンラインでの申込は時間帯を問わず可能と公式に表示されていますが、審査・契約の処理が行われる時間帯は公式サイトでは確認できませんでした。"
+          : hasMaintenance
+          ? "メンテナンスの時間を除いてオンラインで利用できる手続きの表示はありますが、審査・契約の処理が何時から何時まで行われるかは公式サイトでは確認できませんでした。"
           : "即日入金を希望する場合は、同日の受付時間内に申込・審査・契約まで完了させることが前提になります。"
       }${
         cutoffDocumented
@@ -336,6 +341,8 @@ export default async function CompanyHoursPage({ params }: { params: Promise<{ s
               <p className="mt-3 text-sm leading-relaxed text-gray-800">
                 {is24h
                   ? "オンラインでの申込は時間帯を問わず可能と公式に表示されていますが、審査・契約の処理が何時から何時まで行われるかは公式サイトでは確認できませんでした。"
+                  : hasMaintenance
+                  ? "メンテナンスの時間を除いてオンラインで利用できる手続きの表示はありますが、審査・契約の処理が何時から何時まで行われるかは公式サイトでは確認できませんでした。"
                   : "即日入金を希望する場合は、同日の受付時間内に申込・審査・契約まで完了させることが前提になります。"}
               </p>
               {SUBPAGE_SLUGS.includes(slug) && (

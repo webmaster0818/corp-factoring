@@ -127,7 +127,7 @@ export const HOURS_CHECKED_AT: { [slug: string]: string } = {
   "be-trading": "2026年12月1日",
   // ▼ 2026年11月1日 追加分（各社公式サイトで確認）
   "best-factor": "2026年11月1日",
-  "mf-earlypayment": "2026年11月1日",
+  "mf-earlypayment": "2026年12月3日",
   "mentor-capital": "2026年11月1日",
   "minna-factoring": "2026年12月1日",
   "yen-today": "2026年11月1日",
