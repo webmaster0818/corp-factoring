@@ -8,6 +8,7 @@ import { SUBPAGE_SLUGS, parseRate, isNotOffered, pickFacts } from "@/data/subPag
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { DEFAULT_OG_IMAGES } from "@/lib/og";
+import { FEE_OVERRIDE } from "@/data/subPageFeeOverride";
 import { SubPageIntroBox } from "@/components/SubPageIntroBox";
 import { HOURS_LINK_SLUGS } from "@/data/hoursPages";
 import { getLastmod, toJaDate } from "@/lib/pageDates";
@@ -22,6 +23,7 @@ export function generateStaticParams() {
 const yen = (n: number) => `${Math.round(n).toLocaleString("ja-JP")}円`;
 
 function checkedOf(slug: string): string {
+  if (FEE_OVERRIDE[slug]) return FEE_OVERRIDE[slug].checked;
   const row = feeIndex.find((r) => r.slug === slug);
   const m = row?.recheck?.match(/(\d{4}年\d{1,2}月\d{1,2}日)/);
   return m ? m[1] : feeCheckedAt;
@@ -32,10 +34,11 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const company = getCompanyBySlug(slug);
   const row = feeIndex.find((r) => r.slug === slug);
   if (!company || !row || !SUBPAGE_SLUGS.includes(slug)) return { title: "ページが見つかりません" };
-  const title = `${company.name}の手数料は？2社間・3社間の率と100万円の計算例【公式確認】`;
+  const ov = FEE_OVERRIDE[slug];
+  const title = ov?.title ?? `${company.name}の手数料は？2社間・3社間の率と100万円の計算例【公式確認】`;
   const descriptionFull = `${company.name}の手数料は公式表示で2社間「${row.fee2}」${isNotOffered(row.fee3) ? "" : `、3社間「${row.fee3}」`}。100万円の請求書を売った場合の手取りの計算例、手数料以外の費用、他社との比較を、公式サイトで確認した内容（${checkedOf(slug)}確認）で掲載しています。`;
   const descriptionShort = `${company.name}の手数料は公式表示で2社間「${row.fee2}」。手取りの計算例・手数料以外の費用・他社比較を掲載しています（${checkedOf(slug)}確認）。`;
-  const description = descriptionFull.length <= 160 ? descriptionFull : descriptionShort.length <= 160 ? descriptionShort : `${company.name}の手数料を公式表示で確認し、手取りの計算例・手数料以外の費用・他社比較を掲載しています（${checkedOf(slug)}確認）。`;
+  const description = ov ? ov.description : descriptionFull.length <= 160 ? descriptionFull : descriptionShort.length <= 160 ? descriptionShort : `${company.name}の手数料を公式表示で確認し、手取りの計算例・手数料以外の費用・他社比較を掲載しています（${checkedOf(slug)}確認）。`;
   return {
     title,
     description,
@@ -52,6 +55,7 @@ export default async function CompanyFeePage({ params }: { params: Promise<{ slu
   if (!company || !row) notFound();
 
   const checked = checkedOf(slug);
+  const ov = FEE_OVERRIDE[slug];
   const ev = editorialVerifications[slug];
   const r2 = parseRate(row.fee2);
   const r3 = isNotOffered(row.fee3) ? {} : parseRate(row.fee3);
@@ -78,13 +82,13 @@ export default async function CompanyFeePage({ params }: { params: Promise<{ slu
   // 2社間の提供がなく3社間だけ率が出ている会社（例：カイポケ早期入金）は3社間の率で判定する
   const upperUnknown =
     (r2.min !== undefined && r2.max === undefined) || (r2.min === undefined && r3.min !== undefined && r3.max === undefined);
-  const answer = `${company.name}の手数料は、公式表示で2社間ファクタリングが「${row.fee2}」${has3 ? `、3社間ファクタリングが「${row.fee3}」` : "です（3社間は公式に対応の記載がありません）"}${has3 ? "です" : ""}。${
+  const answer = ov?.answer ?? `${company.name}の手数料は、公式表示で2社間ファクタリングが「${row.fee2}」${has3 ? `、3社間ファクタリングが「${row.fee3}」` : "です（3社間は公式に対応の記載がありません）"}${has3 ? "です" : ""}。${
     upperUnknown ? "上限の率は公式に記載がないため、実際の率は見積もりで確認する必要があります。" : ""
   }${r2.min === undefined && r3.min === undefined ? "率が公式に示されていないため、見積もりで確認する必要があります。" : ""}（公式サイト・${checked}確認）`;
 
   const faqs = [
     { question: `${company.name}の手数料はいくらですか？`, answer },
-    {
+    ov?.faqExample ?? {
       question: `${company.name}で100万円の請求書を売ると、手元にいくら残りますか？`,
       answer:
         examples.length > 0
@@ -94,10 +98,11 @@ export default async function CompanyFeePage({ params }: { params: Promise<{ slu
     {
       question: `${company.name}の手数料以外にかかる費用はありますか？`,
       answer:
-        costFacts.length > 0
+        ov ? ov.cost : costFacts.length > 0
           ? costFacts.map((f) => `${f.label}：${f.value}（${f.source}）`).join(" ")
           : `手数料以外の費用（振込手数料・登記費用・印紙代など）の扱いは、${company.name}の公式サイトで確認できた範囲では記載がありませんでした（${checked}時点）。見積もりの際に、総額でいくらかかるかを確認してください。`,
     },
+    ...(ov?.extraFaqs ?? []),
   ];
 
   const lastmod = getLastmod(`/companies/${slug}/tesuryo/`);
@@ -106,7 +111,7 @@ export default async function CompanyFeePage({ params }: { params: Promise<{ slu
     {
       "@context": "https://schema.org",
       "@type": "Article",
-      headline: `${pageTitle}（2社間・3社間の率と計算例）`,
+      headline: ov?.h1 ?? `${pageTitle}（2社間・3社間の率と計算例）`,
       ...(lastmod ? { dateModified: lastmod } : {}),
       author: { "@type": "Organization", name: "ファクタリング比較ナビ", url: `${SITE}/about` },
       publisher: { "@type": "Organization", name: "ファクタリング比較ナビ", logo: { "@type": "ImageObject", url: `${SITE}/images/logo.png` } },
@@ -140,7 +145,7 @@ export default async function CompanyFeePage({ params }: { params: Promise<{ slu
           <Link href="/" className="hover:underline">ホーム</Link> ＞{" "}
           <Link href={`/companies/${slug}/`} className="hover:underline">{company.name}</Link> ＞ 手数料
         </nav>
-          <h1 className="text-[24px] sm:text-[30px] font-bold text-ink leading-[1.45] tracking-[0.01em]">{company.name}の手数料（2社間・3社間）</h1>
+          <h1 className="text-[24px] sm:text-[30px] font-bold text-ink leading-[1.45] tracking-[0.01em]">{ov ? ov.h1 : <>{company.name}の手数料（2社間・3社間）</>}</h1>
           <p className="mt-3 text-xs text-gray-500 num">
           {lastmod ? `更新日：${toJaDate(lastmod)}／` : ""}手数料の公式サイト確認日：{checked}
         </p>
@@ -152,6 +157,16 @@ export default async function CompanyFeePage({ params }: { params: Promise<{ slu
           <p className="text-sm font-bold text-blue-700">回答</p>
           <p className="mt-1 text-sm leading-relaxed text-gray-800">{answer}</p>
         </div>
+        {ov?.note && (
+          <div className="mt-3 rounded-lg border border-gray-200 bg-white p-4">
+            <p className="text-sm leading-relaxed text-gray-800">{ov.note.text}</p>
+            <ul className="mt-2 space-y-1 text-xs text-gray-500">
+              {ov.note.links.map((l) => (
+                <li key={l.url}>出典：<a href={l.url} target="_blank" rel="nofollow noopener noreferrer" className="text-blue-600 underline">{l.label}</a></li>
+              ))}
+            </ul>
+          </div>
+        )}
         <SubPageIntroBox slug={slug} kind="tesuryo" />
 
         <section className="mt-8">
@@ -161,7 +176,7 @@ export default async function CompanyFeePage({ params }: { params: Promise<{ slu
               <tbody>
                 {[
                   ["2社間ファクタリング", row.fee2],
-                  ["3社間ファクタリング", row.fee3],
+                  ["3社間ファクタリング", ov && !has3 ? "公式に記載なし" : row.fee3],
                   ["最短入金", row.speed],
                   ["利用可能額", row.amount],
                   ["対象", row.target],
@@ -185,8 +200,34 @@ export default async function CompanyFeePage({ params }: { params: Promise<{ slu
         </section>
 
         <section className="mt-8">
-          <h2 className="section-title section-title-sm">100万円の請求書を売った場合の計算例</h2>
-          {examples.length > 0 ? (
+          <h2 className="section-title section-title-sm">{ov?.exampleHeading ?? "100万円の請求書を売った場合の計算例"}</h2>
+          {ov ? (
+            <>
+              {ov.exampleRows && (
+                <div className="mt-3 overflow-x-auto rounded-lg border border-gray-200">
+                  <table className="w-full min-w-[420px] text-sm">
+                    <thead>
+                      <tr className="border-b-2 border-gray-200 bg-gray-50">
+                        {ov.exampleHead?.map((h, i) => (
+                          <th key={h} className={`px-3 py-2.5 font-bold text-gray-700 ${i ? "text-right" : "text-left"}`}>{h}</th>
+                        ))}
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {ov.exampleRows.map((row2) => (
+                        <tr key={row2[0]} className="border-b border-gray-100 last:border-0">
+                          {row2.map((c, i) => (
+                            <td key={i} className={`px-3 py-2.5 text-gray-800 ${i ? "text-right" : ""}`}>{c}</td>
+                          ))}
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              )}
+              <p className="mt-3 text-sm leading-relaxed text-gray-800">{ov.exampleNote}</p>
+            </>
+          ) : examples.length > 0 ? (
             <>
               <div className="mt-3 overflow-x-auto rounded-lg border border-gray-200">
                 <table className="w-full min-w-[420px] text-sm">
@@ -221,7 +262,7 @@ export default async function CompanyFeePage({ params }: { params: Promise<{ slu
 
         <section className="mt-8">
           <h2 className="section-title section-title-sm">手数料以外の費用</h2>
-          {costFacts.length > 0 ? (
+          {!ov && costFacts.length > 0 ? (
             <ul className="mt-3 space-y-2 text-sm leading-relaxed text-gray-800">
               {costFacts.map((f, i) => (
                 <li key={i}>・{f.label}：{f.value}<span className="text-xs text-gray-500">（{f.source}）</span></li>
