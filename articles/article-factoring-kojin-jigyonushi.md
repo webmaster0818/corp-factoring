@@ -210,11 +210,11 @@
 | 区分 | 社数 | 会社 |
 |---|---:|---|
 | 個人事業主が使える | 39 | [ビートレーディング](/companies/be-trading/)・[QuQuMo](/companies/ququmo/)・[アクセルファクター](/companies/accel-factor/)・[ベストファクター](/companies/best-factor/)・[ペイトナー](/companies/paytner/)・[ラボル](/companies/labol/)・[PayToday](/companies/paytoday/)・[日本中小企業金融サポート機構](/companies/support-kinyu/)・[トップ・マネジメント](/companies/top-management/)・[メンターキャピタル](/companies/mentor-capital/)・[えんナビ](/companies/ennavi/)・[FREENANCE](/companies/freenance/)・[JTC](/companies/jtc/)・[株式会社No.1](/companies/no1/)・[セーフトラスト](/companies/safe-trust/)・[ファクタリングのTRY](/companies/try/)・[MSFJ](/companies/msfj/)・[レバンタ](/companies/levanta/)・[トラストゲートウェイ](/companies/trust-gateway/)・[バイオン](/companies/bion/)・[RFD](/companies/rfd/)・[うりかけ堂](/companies/urikakedo/)・[買速](/companies/kaisoku/)・[OLTA](/companies/olta/)・[GoodPlus](/companies/goodplus/)・[ファクタリングZERO](/companies/factoring-zero/)・[西日本ファクター](/companies/nishinihon-factor/)・[事業資金エージェント](/companies/jigyoshikin-agent/)・[ウィット](/companies/wit/)・[けんせつくん](/companies/kensetsukun/)・[ファクターズ](/companies/factors/)・[建設Pay](/companies/kensetsu-pay/)・[Chatwork 先払い](/companies/chatwork-sakibarai/)・[三菱ＵＦＪファクター](/companies/mufg-factor/)・[スリーエス](/companies/three-s/)・[ソクデル](/companies/sokuderu/)・[FPSメディカル（アクリーティブ）](/companies/fps-medical/)・[プログレス](/companies/progress/)・[JBL](/companies/jbl/) |
-| 法人に限ると公式に記載 | 9 | [マネーフォワード 早期入金](/companies/mf-earlypayment/)・[¥Today](/companies/yen-today/)・[ファクタープラン](/companies/factor-plan/)・[アウル経済](/companies/owl-keizai/)・[インボイスPay](/companies/invoice-pay/)（取扱停止）・[GMO BtoB早払い](/companies/gmo-btob-hayabarai/)・[ネクストワン](/companies/next-one/)・[エスコム](/companies/escom/)・[JPS](/companies/jps/) |
-| 公式内で表記が分かれる | 3 | [PMG](/companies/pmg/)（よくある質問は個人事業主も可、一部のページは法人のみ）・[エーストラスト](/companies/ace-trust/)（原則法人、個人事業主は公式内で表記が分かれる）・[KKT](/companies/kkt/)（法人向けの案内ページは法人のみ、以前の案内ページの見積りフォームには個人事業主の選択肢あり） |
+| 法人に限ると公式に記載 | 10 | [マネーフォワード 早期入金](/companies/mf-earlypayment/)・[¥Today](/companies/yen-today/)・[ファクタープラン](/companies/factor-plan/)・[アウル経済](/companies/owl-keizai/)・[インボイスPay](/companies/invoice-pay/)（取扱停止）・[GMO BtoB早払い](/companies/gmo-btob-hayabarai/)・[ネクストワン](/companies/next-one/)・[エスコム](/companies/escom/)・[JPS](/companies/jps/)・[エーストラスト](/companies/ace-trust/)（2026年12月4日確認） |
+| 公式内で表記が分かれる | 2 | [PMG](/companies/pmg/)（よくある質問は個人事業主も可、一部のページは法人のみ）・[KKT](/companies/kkt/)（公式トップとよくある質問は個人事業主も可、法人向けの案内ページは法人のみ・2026年12月4日確認） |
 | 個人事業主の可否を公式で確認できない | 8 | [みんなのファクタリング](/companies/minna-factoring/)・[いーばんく](/companies/ebank/)・[インボイスファクター](/companies/invoice-factor/)・[カイポケ早期入金](/companies/kaipoke-early/)・[CoolPay](/companies/coolpay/)・[ビジペイ](/companies/bizpay/)・[リコーリース](/companies/ricoh-lease/)・[メドレー早期資金サポート](/companies/medley/) |
 
-確認日は2026年7月21日〜11月10日です。前半の14社のうち、みんなのファクタリング（「事業主様向け」の表示・2026年10月31日確認）だけが39社に入りません。
+確認日は2026年7月21日〜11月10日です（エーストラストとKKTは12月4日）。前半の14社のうち、みんなのファクタリング（「事業主様向け」の表示・2026年10月31日確認）だけが39社に入りません。
 
 ### 使える39社のうち、条件を公式に書いている会社
 

@@ -33,6 +33,8 @@ const NAME_ALIAS: { [slug: string]: string } = {
 const PAGE_UPDATED_OVERRIDE: { [slug: string]: [string, string] } = {
   pmg: ["2026年11月27日", "2026-11-27"],
   "mf-earlypayment": ["2026年12月3日", "2026-12-03"],
+  kkt: ["2026年12月4日", "2026-12-04"],
+  "jigyoshikin-agent": ["2026年12月4日", "2026-12-04"],
   "be-trading": ["2026年10月29日", "2026-10-29"],
   paytner: ["2026年10月28日", "2026-10-28"],
   "support-kinyu": ["2026年11月28日", "2026-11-28"],
