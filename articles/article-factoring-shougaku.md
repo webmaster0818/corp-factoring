@@ -9,7 +9,7 @@
 
 請求書の金額が10万円前後や50万円以下と少額で、ファクタリングを断られるのではないかと懸念する方に向けて解説します。
 
-当サイト掲載59社のうち、利用可能額の下限を10万円以下（下限なしを含む）と公式に表示している会社は19社です（各社の公式サイト・2026年10月14日〜11月10日確認）。下限を1万円とする会社が5社、下限なしと明記している会社が4社ある一方、下限を30万円以上としている会社は16社、下限の記載がない会社は19社です。
+当サイト掲載59社のうち、利用可能額の下限を10万円以下（下限なしを含む）と公式に表示している会社は19社です（各社の公式サイト・2026年10月14日〜11月10日確認）。下限を1万円とする会社が5社、下限なしと明記している会社が4社ある一方、下限を30万円以上としている会社は17社、下限の記載がない会社は18社です。
 
 この記事では、少額ファクタリングの条件・メリット・手数料の特徴と、少額の請求書で使える会社の公式表示をまとめています。
 
@@ -21,7 +21,7 @@
 
 ファクタリングの「少額・小口」に決まった金額の定義はありません。この記事では、各社が公式に表示している利用可能額の下限で比べます。
 
-下限を30万円以上としている会社は16社で、うち100万円はJTC・GMO BtoB早払い・三菱ＵＦＪファクターの3社です（下の表）。
+下限を30万円以上としている会社は17社で、うち100万円はJTC・GMO BtoB早払い・三菱ＵＦＪファクターの3社です（下の表）。
 
 ---
 
@@ -41,15 +41,13 @@
 | 10万円 | 8社 | [PayToday](/companies/paytoday/)・[ファクタリングのTRY](/companies/try/)・[MSFJ](/companies/msfj/)・[レバンタ](/companies/levanta/)・[トラストゲートウェイ](/companies/trust-gateway/)・[買速](/companies/kaisoku/)・[西日本ファクター](/companies/nishinihon-factor/)・[事業資金エージェント](/companies/jigyoshikin-agent/) | PayTodayのよくある質問は上限・下限なしと回答。MSFJのよくある質問は下限「特にはございません」。西日本ファクターは2026年10月6日から10万円以上に対応 | 10月14日〜11月1日 |
 | 15万円 | 1社 | [CoolPay](/companies/coolpay/) | 2回目以降は3万円から | 11月1日 |
 | 20万円 | 3社 | [セーフトラスト](/companies/safe-trust/)・[インボイスPay](/companies/invoice-pay/)・[ファクタリングZERO](/companies/factoring-zero/) | セーフトラストは20万円以下も相談可としています | 10月31日〜11月7日 |
-| 30万円 | 8社 | [アクセルファクター](/companies/accel-factor/)・[ベストファクター](/companies/best-factor/)・[トップ・マネジメント](/companies/top-management/)・[えんナビ](/companies/ennavi/)・[うりかけ堂](/companies/urikakedo/)・[ネクストワン](/companies/next-one/)・[エスコム](/companies/escom/)・[ビジペイ](/companies/bizpay/) | ベストファクターは公式トップ・個人事業主向けページが「10万円〜」、少額向けのベストファクターQUICKは10万円〜（11月23日確認）。えんナビは ennavi.tokyo の表示が50万円〜 | 10月25日〜11月7日 |
+| 30万円 | 9社 | [アクセルファクター](/companies/accel-factor/)・[ベストファクター](/companies/best-factor/)・[トップ・マネジメント](/companies/top-management/)・[えんナビ](/companies/ennavi/)・[うりかけ堂](/companies/urikakedo/)・[ネクストワン](/companies/next-one/)・[KKT](/companies/kkt/)・[エスコム](/companies/escom/)・[ビジペイ](/companies/bizpay/) | ベストファクターは公式トップ・個人事業主向けページが「10万円〜」、少額向けのベストファクターQUICKは10万円〜（11月23日確認）。えんナビは ennavi.tokyo の表示が50万円〜。KKTは公式トップに「買取金額は30万円から、上限はありません」 | 10月25日〜12月4日 |
 | 50万円 | 5社 | [PMG](/companies/pmg/)・[株式会社No.1](/companies/no1/)・[ファクタープラン](/companies/factor-plan/)・[アウル経済](/companies/owl-keizai/)・[JPS](/companies/jps/) | アウル経済は原則50万円以上。JPSは50万円〜3億円 | 10月14日〜11月10日 |
 | 100万円 | 3社 | [JTC](/companies/jtc/)・[GMO BtoB早払い](/companies/gmo-btob-hayabarai/)・[三菱ＵＦＪファクター](/companies/mufg-factor/) | GMO BtoB早払いは1回あたりの合計（請求書あたりは数万円から） | 10月31日〜11月6日 |
 | 目安のみ | 2社 | [マネーフォワード 早期入金](/companies/mf-earlypayment/)（数万円〜）・[メドレー早期資金サポート](/companies/medley/)（数十万円〜） | マネーフォワード 早期入金のよくある質問は、最低金額を申込ごとの審査で判断 | 10月31日〜11月6日 |
-| 下限の記載なし | 19社 | [QuQuMo](/companies/ququmo/)・[メンターキャピタル](/companies/mentor-capital/)・[みんなのファクタリング](/companies/minna-factoring/)・[¥Today](/companies/yen-today/)・[いーばんく](/companies/ebank/)・[インボイスファクター](/companies/invoice-factor/)・[エーストラスト](/companies/ace-trust/)・[RFD](/companies/rfd/)・[カイポケ早期入金](/companies/kaipoke-early/)・[KKT](/companies/kkt/)・[けんせつくん](/companies/kensetsukun/)・[ファクターズ](/companies/factors/)・[建設Pay](/companies/kensetsu-pay/)・[Chatwork 先払い](/companies/chatwork-sakibarai/)・[リコーリース](/companies/ricoh-lease/)・[スリーエス](/companies/three-s/)・[ソクデル](/companies/sokuderu/)・[プログレス](/companies/progress/)・[JBL](/companies/jbl/) | ¥Todayは紹介先による。建設Payは運営会社DMCの自社サイトに「10万円〜1億円」の表示。ソクデルの公式トップは「即日 1,000 万円 まで 可能」 | 7月21日〜11月10日 |
+| 下限の記載なし | 18社 | [QuQuMo](/companies/ququmo/)・[メンターキャピタル](/companies/mentor-capital/)・[みんなのファクタリング](/companies/minna-factoring/)・[¥Today](/companies/yen-today/)・[いーばんく](/companies/ebank/)・[インボイスファクター](/companies/invoice-factor/)・[エーストラスト](/companies/ace-trust/)・[RFD](/companies/rfd/)・[カイポケ早期入金](/companies/kaipoke-early/)・[けんせつくん](/companies/kensetsukun/)・[ファクターズ](/companies/factors/)・[建設Pay](/companies/kensetsu-pay/)・[Chatwork 先払い](/companies/chatwork-sakibarai/)・[リコーリース](/companies/ricoh-lease/)・[スリーエス](/companies/three-s/)・[ソクデル](/companies/sokuderu/)・[プログレス](/companies/progress/)・[JBL](/companies/jbl/) | ¥Todayは紹介先による。建設Payは運営会社DMCの自社サイトに「10万円〜1億円」の表示。ソクデルの公式トップは「即日 1,000 万円 まで 可能」 | 7月21日〜11月10日 |
 
-10万円以下の下限を表示している会社は、下限なしと明記4社・1万円5社・5万円1社・10万円8社の18社に、「数万円〜」の目安を示すマネーフォワード 早期入金を加えた19社です。15万円・20万円は4社、30万円以上は16社、目安が「数十万円〜」の会社が1社、下限の記載がない会社が19社で、合計59社です。
-
-KKTは2026年12月4日の再確認で、買取金額を30万円からとする記載を確認しました（上の表の社数は再確認前の区分のままです）。
+10万円以下の下限を表示している会社は、下限なしと明記4社・1万円5社・5万円1社・10万円8社の18社に、「数万円〜」の目安を示すマネーフォワード 早期入金を加えた19社です。15万円・20万円は4社、30万円以上は17社、目安が「数十万円〜」の会社が1社、下限の記載がない会社が18社で、合計59社です。
 
 下限の単位は会社によって異なります。レバンタとトラストゲートウェイは売掛先1社あたり、三菱ＵＦＪファクターは1カ月当たり、CoolPayとビジペイは初回の請求書の額です。何枚かの請求書をまとめて申し込む場合や、2回目以降の利用では、どの単位の下限かを申込前に確かめてください。
 

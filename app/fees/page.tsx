@@ -290,7 +290,7 @@ export default async function FeesPage() {
                     <h3 className="font-bold text-green-700 mb-3 text-xl">3社間ファクタリング</h3>
                     <p className="text-sm text-gray-700 mb-2">売掛先の承諾を得て、売掛先から直接ファクタリング会社に支払ってもらう方式です。売掛先に利用が知られます。</p>
                     <ul className="space-y-1.5 text-sm text-gray-700 list-disc pl-5">
-                      <li>掲載59社のうち、3社間に対応すると公式に記載している会社は36社、そのうち3社間の率を数字で示している会社は18社</li>
+                      <li>掲載59社のうち、3社間に対応すると公式に記載している会社は37社、そのうち3社間の率を数字で示している会社は18社</li>
                       <li>2社間・3社間の両方の下限を数字で示している12社では、3社間の下限が2社間より低い会社が9社、同じ会社が3社、高い会社は0社</li>
                     </ul>
                   </div>
