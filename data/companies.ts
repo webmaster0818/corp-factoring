@@ -112,10 +112,10 @@ export const factoringCompanies: FactoringCompany[] = [
       "2社間ファクタリングのみ（公式「当社との直接の2社間ファクタリング」）" // ququmo.net（2026年10月22日確認）
     ],
     companyInfo: {
-      established: "公式に記載なし",
-      capital: "公式に記載なし",
+      established: "2017年（平成29年）9月（運営会社 株式会社アクティブサポート）",
+      capital: "1,000万円（運営会社 株式会社アクティブサポート）",
       address: "東京都豊島区南池袋2-13-10 南池袋山本ビル3階"
-    },
+    }, // 運営会社サイトの会社概要（ac-s.net/aboutus/）・QuQuMo Online の会社概要（ququmo.com・資本金のみ）で2026年12月7日確認。旧値「公式に記載なし」は ququmo.net の運営会社欄に記載がないことによる
     requiredDocuments: ["請求書", "通帳"],
     url: "https://ququmo.net/",
     a8Html: "<a href=\"https://px.a8.net/svt/ejp?a8mat=4B650J+57JSTM+4JGG+BWVTE\" rel=\"nofollow\">QuQuMo online（公式サイト）</a> <img border=\"0\" width=\"1\" height=\"1\" src=\"https://www18.a8.net/0.gif?a8mat=4B650J+57JSTM+4JGG+BWVTE\" alt=\"\">",
