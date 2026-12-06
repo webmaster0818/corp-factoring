@@ -2061,7 +2061,7 @@ export const factoringCompanies: FactoringCompany[] = [
     name: "ソクデル",
     nameKana: "そくでる",
     slug: "sokuderu",
-    fees: { min: 5.0, max: 0 }, // 公式トップ「買取手数料 5%〜」。上限と2社間・3社間別の率は記載なし（2026年11月10日確認）
+    fees: { min: 5.0, max: 0 }, // 公式トップ「買取手数料 5%〜」。上限と2社間・3社間別の率は記載なし（2026年12月6日確認）
     speed: "最短60分（公式トップ）／最短即日（ご利用までの流れ）",
     minAmount: 0,
     maxAmount: "公式に記載なし",
