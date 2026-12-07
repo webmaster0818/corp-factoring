@@ -156,7 +156,7 @@ const beTradingDetails: CompanyDetailData = {
     {
       companyName: "PMG",
       amount: "50万円〜2億円以上",
-      speed: "最短2時間",
+      speed: "申込みから最短30分（公式FAQ・2026年12月7日確認）",
       target: "法人",
       note: "大口の資金調達に対応"
     },

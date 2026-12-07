@@ -19,9 +19,9 @@ repo_head: c0df3a3
 - 関連：[税金を滞納していてもファクタリングは使えるか](/articles/article-factoring-zeikin/)・[ファクタリングの審査に落ちる理由と対処法](/articles/article-factoring-shinsa-ochita/)
 
 ## 照合用の根拠
-- 未納・分納｜editorialVerification sokuderu facts「審査の考え方」｜2026年11月10日
-- 必要書類｜facts「必要書類」／conditionFacts sokuderu.docs list｜2026年11月10日
-- 業種・信用情報｜companyLead sokuderu auditFacts（公式Q&A）｜2026年11月10日
+- 未納・分納｜editorialVerification sokuderu facts「審査の考え方」｜2026年12月7日
+- 必要書類｜facts「必要書類」／conditionFacts sokuderu.docs list｜2026年12月7日
+- 業種・信用情報｜companyLead sokuderu auditFacts（公式Q&A）｜2026年12月7日
 - JPS 滞納｜editorialVerification jps facts「審査の考え方」｜2026年11月10日
 - アクリーティブ 滞納｜editorialVerification fps-medical facts「審査の考え方」｜2026年11月10日
 - スリーエス 必要書類｜editorialVerification three-s facts「必要書類」｜2026年11月10日

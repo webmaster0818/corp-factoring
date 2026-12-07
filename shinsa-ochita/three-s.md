@@ -14,7 +14,7 @@ repo_head: c0df3a3
 銀行からの借り入れを返済中でも、売掛金があれば利用でき、起業して間もない場合も利用できると回答しています（公式Q&A・2026年11月10日確認）。
 
 ### 条件に合わなかった場合の次の手
-- [ソクデル](/companies/sokuderu/shinsa/)：債権譲渡登記を避けたい場合、ソクデルは「原則登記はしておりません。」と回答しています（公式Q&A・2026年11月10日確認）
+- [ソクデル](/companies/sokuderu/shinsa/)：債権譲渡登記を避けたい場合、ソクデルは「原則登記はしておりません。」と回答しています（公式Q&A・2026年12月7日確認）
 - [JBL](/companies/jbl/shinsa/)：決算書や6ヶ月分の通帳を用意できる場合、JBLは必要書類に請求書・身分証明書・預金通帳等（過去6ヶ月分）・決算書（直近1期分。個人事業主は確定申告書）・成因資料を挙げています（公式「ご契約までの流れ」・2026年11月10日確認）
 - 関連：[通帳がない場合のファクタリング](/articles/article-factoring-tsucho-nashi/)・[ファクタリングの審査に落ちる理由と対処法](/articles/article-factoring-shinsa-ochita/)
 
@@ -23,5 +23,5 @@ repo_head: c0df3a3
 - 入金は審査の内容次第｜facts「入金スピード」｜2026年11月10日
 - 面談・登記｜facts「契約方法」「債権譲渡登記」｜2026年11月10日
 - 借入返済中・起業間もない｜companyLead three-s auditFacts（公式Q&A）｜2026年11月10日
-- ソクデル 登記｜editorialVerification sokuderu facts「債権譲渡登記」｜2026年11月10日
+- ソクデル 登記｜editorialVerification sokuderu facts「債権譲渡登記」｜2026年12月7日
 - JBL 必要書類・対象｜editorialVerification jbl facts「必要書類」「対象」｜2026年11月10日
