@@ -168,8 +168,8 @@ export const HOURS_CHECKED_AT: { [slug: string]: string } = {
   // ▼ 2026年11月10日 追加分（新規掲載・各社公式サイトで確認）
   "sokuderu": "2026年12月6日",
   "jps": "2026年11月10日",
-  "fps-medical": "2026年11月10日",
-  "progress": "2026年11月10日",
+  "fps-medical": "2026年12月8日",
+  "progress": "2026年12月8日",
   "jbl": "2026年11月10日",
 };
 

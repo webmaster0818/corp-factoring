@@ -14,7 +14,7 @@ repo_head: c0df3a3
 
 ### 条件に合わなかった場合の次の手
 - [JPS](/companies/jps/shinsa/)：税金を滞納している法人の場合、JPSは「滞納の状況にもよりますが基本的には利用できます。」と回答しています（法人限定・公式よくある質問・2026年11月10日確認）
-- [FPSメディカル（アクリーティブ）](/companies/fps-medical/shinsa/)：医療機関・介護事業者で税金・社会保険の滞納がある場合、アクリーティブは申込みは可能（審査あり）と回答しています（公式よくあるご質問・2026年11月10日確認）
+- [FPSメディカル（アクリーティブ）](/companies/fps-medical/shinsa/)：医療機関・介護事業者で税金・社会保険の滞納がある場合、アクリーティブは申込みは可能（審査あり）と回答しています（公式よくあるご質問・2026年12月8日確認）
 - [スリーエス](/companies/three-s/shinsa/)：決算書を用意できない場合、スリーエスは必要書類を「【通帳３か月分】【買取対象請求書】の2点のみ」としています（公式「ご契約の流れ」・2026年11月10日確認）
 - 関連：[税金を滞納していてもファクタリングは使えるか](/articles/article-factoring-zeikin/)・[ファクタリングの審査に落ちる理由と対処法](/articles/article-factoring-shinsa-ochita/)
 
@@ -23,5 +23,5 @@ repo_head: c0df3a3
 - 必要書類｜facts「必要書類」／conditionFacts sokuderu.docs list｜2026年12月7日
 - 業種・信用情報｜companyLead sokuderu auditFacts（公式Q&A）｜2026年12月7日
 - JPS 滞納｜editorialVerification jps facts「審査の考え方」｜2026年11月10日
-- アクリーティブ 滞納｜editorialVerification fps-medical facts「審査の考え方」｜2026年11月10日
+- アクリーティブ 滞納｜editorialVerification fps-medical facts「審査の考え方」｜2026年12月8日
 - スリーエス 必要書類｜editorialVerification three-s facts「必要書類」｜2026年11月10日
