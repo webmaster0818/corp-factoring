@@ -405,7 +405,7 @@ const officesMap: { [slug: string]: { offices: CompanyOffice[]; note: string } }
       { name: "名古屋支社", address: "〒453-0014 愛知県名古屋市中村区則武2-3−2 サン・オフィス名古屋3F", tel: "052-414-4107" },
       { name: "福岡支社", address: "〒812-0011 福岡県福岡市博多区博多駅前1-15-20 NMF博多駅前ビル2F", tel: "092-419-2433" },
     ],
-    note: "出典：株式会社No.1 公式「会社概要」（https://no1service.co.jp/company/ ・2026年11月29日確認）。受付時間は平日9:00〜19:00（土日祝休）。支社ごとの来店の受付時間は公式サイトに記載がありません。",
+    note: "出典：株式会社No.1 公式「会社概要」（https://no1service.co.jp/company/ ・2026年12月10日確認）。受付時間は平日9:00〜19:00（土日祝休）。支社ごとの来店の受付時間は公式サイトに記載がありません。",
   },
   pmg: {
     offices: [
