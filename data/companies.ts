@@ -1006,7 +1006,7 @@ export const factoringCompanies: FactoringCompany[] = [
     name: "バイオン",
     nameKana: "ばいおん",
     slug: "bion",
-    fees: { min: 10, max: 10 }, // 公式「料金」サービス利用料 申請金額の10%（別途振込手数料500円）（2026年11月22日確認）
+    fees: { min: 10, max: 10 }, // 公式「料金」サービス利用料 申請金額の10%（別途振込手数料500円）（2026年12月9日確認）
     speed: "最短60分（即日買取）",
     minAmount: 50000,
     maxAmount: "公式に記載なし",
@@ -1280,7 +1280,7 @@ export const factoringCompanies: FactoringCompany[] = [
     name: "OLTA",
     nameKana: "おるた",
     slug: "olta",
-    fees: { min: 2.0, max: 9.0 }, // 公式「費用は手数料2〜9%のみ 手数料は諸経費などすべて込み」（2026年11月22日確認）
+    fees: { min: 2.0, max: 9.0 }, // 公式「費用は手数料2〜9%のみ 手数料は諸経費などすべて込み」（2026年12月9日確認）
     speed: "最短即日",
     minAmount: 0,
     maxAmount: "上限なし",
