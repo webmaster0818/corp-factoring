@@ -224,7 +224,9 @@ export default async function Home() {
                   <Link href="#ranking" className="text-sm font-bold text-blue-600 hover:underline">
                     掲載{FEE_COMPANY_COUNT}社を見る →
                   </Link>
-                  
+                  <Link href="/companies/faclabo/" className="text-xs text-gray-600 hover:text-blue-600 hover:underline">
+                    新規掲載：FacLabo（集計外）
+                  </Link>
                 </div>
               </div>
 

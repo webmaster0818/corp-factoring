@@ -178,6 +178,7 @@ export default async function FeesPage() {
                   <li><strong>含めていない会社：</strong>一律の率の会社（ペイトナー・ラボル・バイオン・Chatwork 先払い。いずれも一律10%）、公式内でページによって下限の表示が異なる会社（例：建設Payはサイトに1%〜、運営会社の自社サイトに2%〜）、率を公表していない会社、2社間の手数料の記載がない会社。</li>
                   <li><strong>確認日：</strong>{LOW_FEE2_CHECKED}に{LOW_FEE2.length}社の公式サイトで下限の表示を確認しました。2社間・3社間の欄は当サイトの記録（下の一覧と同じ）です。</li>
                   <li>区分の方法は「<Link href="/articles/article-factoring-koushiki-data/" className="text-blue-600 underline">ファクタリング会社59社の公式表示の集計</Link>」の表1（2社間手数料の下限の分布）と同じです。</li>
+                  <li>2026年12月10日に掲載した<Link href="/companies/faclabo/" className="text-blue-600 underline">FacLabo</Link>は{FEE_COMPANY_COUNT}社の集計に入れていません（公式のよくある質問では2社間10〜20%程度・3社間1〜9%程度が目安）。</li>
                 </ul>
               </div>
 

@@ -185,7 +185,7 @@ export const conditionFacts: { [slug: string]: Partial<Record<ConditionFactKey, 
     kaigo: {"value": "公式に記載なし", "source": "https://j-t-c.info/", "checkedAt": "2026年11月1日"},
   },
   "yen-today": {
-    donichi: {"value": "公式に記載なし", "source": "https://www.yen-today.jp/", "checkedAt": "2026年11月1日", "quote": "24 時間受付中・最短 30 分でお振込完了（土日祝の審査・入金の記載なし）", "note": "一括申込サービス。審査・入金は紹介先のファクタリング会社が行う"},
+    donichi: {"value": "公式に記載なし", "source": "https://www.yen-today.jp/", "checkedAt": "2026年12月11日", "quote": "24時間受付中・審査後最短30分でお振込（土日祝の審査・入金の記載なし）", "note": "一括申込サービス。審査・入金は紹介先のファクタリング会社が行う"},
     nisha: {"value": "可", "source": "https://www.yen-today.jp/", "checkedAt": "2026年11月1日", "quote": "Q.二社間ファクタリングは可能でしょうか？ A.二社間、三社間いずれも可能です。", "note": "FAQの回答（アコーディオンを開くと表示）。一括申込サービスのため、契約は紹介先（提携先）のファクタリング会社と結ぶ"},
     sansha: {"value": "可", "source": "https://www.yen-today.jp/", "checkedAt": "2026年11月1日", "quote": "二社間、三社間いずれも可能です。", "note": "FAQの回答（アコーディオンを開くと表示）。一括申込サービスのため、契約は紹介先（提携先）のファクタリング会社と結ぶ"},
     kessansho: {"value": "一覧に記載なし", "source": "https://www.yen-today.jp/", "checkedAt": "2026年11月1日", "quote": "書類が多くて 面倒そう… 請求書と 銀行通帳の 2点だけ"},
