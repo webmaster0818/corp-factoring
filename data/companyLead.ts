@@ -42,6 +42,8 @@ export interface LeadSection {
   bullets?: string[];
   note?: string; // 出典・確認日
   links?: { href: string; label: string }[]; // 子ページなど内部リンク
+  badge?: string; // 見出しの上に出す区分ラベル（例：別サービスであることの明示）
+  externalLinks?: { url: string; label: string }[]; // 公式サイトの通常URL（ASP計測リンクは不可）
 }
 
 export const companyLeads: { [slug: string]: CompanyLead } = {
@@ -540,6 +542,7 @@ export const companyLeads: { [slug: string]: CompanyLead } = {
       { href: "/companies/best-factor/eigyo-jikan/", label: "ベストファクターの営業時間・土日" },
       { href: "/companies/best-factor/shinsa/", label: "ベストファクターの審査時間・必要書類" },
       { href: "/companies/best-factor/tesuryo/", label: "ベストファクターの手数料" },
+      { href: "#bestfactor-quick", label: "少額（10万円〜）のベストファクターQUICK" },
       { href: "/articles/article-factoring-kuchikomi/", label: "ファクタリング会社の口コミ件数の比較" },
     ],
     sources: [
@@ -628,15 +631,16 @@ export const companyLeads: { [slug: string]: CompanyLead } = {
           { href: "/companies/best-factor/shinsa/", label: "ベストファクターの審査時間・必要書類 →" },
         ],
       },
-      // 少額の請求書向けサイト「ベストファクターQUICK」（bestfactor-quick.jp）。2026年11月19日に確認。
+      // 少額の請求書向けサイト「ベストファクターQUICK」（bestfactor-quick.jp）。2026年11月19日に確認、12月10日に全項目を再確認（felmat「ベストファクター少額」の記事審査で、通常版と分けた少額の紹介を求められたため）。
       // 通常のベストファクター（bestfactor.jp）の条件と混同しないよう、QUICK のサイトに書かれた内容だけをこの節に置く。
       {
         id: "bestfactor-quick",
-        heading: "ベストファクターQUICK（少額の請求書の買取）の条件と通常のベストファクターとの違い",
+        badge: "少額向けの別サービス（通常のベストファクターとは条件が異なります）",
+        heading: "ベストファクター少額（ベストファクターQUICK）：10万円からの請求書買取の条件と、通常のベストファクターとの違い",
         intro: [
           "ベストファクターQUICK（bestfactor-quick.jp）は、株式会社アレシアが運営する、少額の請求書の買取を案内するサイトです。",
           "公式トップ（bestfactor.jp）の「個人事業主・フリーランスも歓迎」の欄からリンクされています。",
-          "この節には、ベストファクターQUICKのサイトに記載された内容のみを掲載しています。上記の手数料・買取可能額・電話番号などは通常のベストファクターの条件で、この節の内容とは異なります（2026年11月19日確認）。",
+          "この節には、ベストファクターQUICKのサイトに記載された内容のみを掲載しています。このページのほかの節の手数料・買取可能額・電話番号などは通常のベストファクターの条件で、この節の内容とは異なります（2026年12月10日確認）。",
         ],
         table: {
           head: ["項目", "ベストファクターQUICKの記載", "出典"],
@@ -658,7 +662,8 @@ export const companyLeads: { [slug: string]: CompanyLead } = {
           "手数料は、通常のベストファクターが買取金額別の目安表（2社間の100万円未満は5〜20%など）を掲載している一方、ベストファクターQUICKのサイトは「2%〜」のみの記載です。少額の請求書の手数料は見積もりで確認してください",
           "入金までの目安は、通常のベストファクターの2社間が最短6時間、ベストファクターQUICKが最短即日です",
         ],
-        note: "2026年11月19日にベストファクターQUICK（bestfactor-quick.jp のトップ・無料相談フォーム・書類提出ページ）と公式トップ（bestfactor.jp）で確認。ご利用前に、公式サイトにて最新情報をご確認ください。",
+        note: "2026年11月19日にベストファクターQUICK（bestfactor-quick.jp のトップ・無料相談フォーム・書類提出ページ）と公式トップ（bestfactor.jp）で確認し、2026年12月10日に全項目を再確認。ご利用前に、公式サイトにて最新情報をご確認ください。",
+        externalLinks: [{ url: "https://bestfactor-quick.jp/", label: "ベストファクターQUICK（少額向け）の公式サイトを見る" }],
       },
     ],
     auditFacts: [

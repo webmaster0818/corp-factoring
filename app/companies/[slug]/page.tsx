@@ -507,6 +507,9 @@ export default function CompanyPage({
           <section key={sec.id} id={sec.id} className="mb-8 scroll-mt-4">
             <Card className="border border-line">
               <CardHeader className="bg-white border-b border-line pb-4">
+                {sec.badge && (
+                  <p className="mb-2"><span className="inline-block border border-cta text-cta text-xs font-bold px-2 py-0.5 rounded-sm">{sec.badge}</span></p>
+                )}
                 <h2 className="section-title section-title-sm">{sec.heading}</h2>
               </CardHeader>
               <CardContent className="pt-5">
@@ -547,6 +550,13 @@ export default function CompanyPage({
                   </ul>
                 )}
                 {sec.note && <p className="text-xs text-gray-500 leading-relaxed">{sec.note}</p>}
+                {sec.externalLinks && sec.externalLinks.length > 0 && (
+                  <p className="mt-3 flex flex-wrap gap-3">
+                    {sec.externalLinks.map((l) => (
+                      <a key={l.url} href={l.url} target="_blank" rel="nofollow noopener" className="inline-block border border-cta text-cta font-bold text-sm py-2 px-4 rounded-md hover:bg-soft">{l.label} →</a>
+                    ))}
+                  </p>
+                )}
                 {sec.links && sec.links.length > 0 && (
                   <p className="mt-2 text-sm">
                     {sec.links.map((l, i) => (
