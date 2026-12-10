@@ -1042,7 +1042,7 @@ export const factoringCompanies: FactoringCompany[] = [
     name: "RFD株式会社",
     nameKana: "あーるえふでぃー",
     slug: "rfd",
-    fees: { min: 3.0, max: 0 }, // 公式LP（rfd-tokyo.com/lp1/）「手数料 3 % 〜」。上限率は公式に記載なし（2026年10月31日確認・2026年11月24日再確認）
+    fees: { min: 3.0, max: 0 }, // 公式LP（rfd-tokyo.com/lp1/）「手数料 3 % 〜」。上限率は公式に記載なし（2026年10月31日確認・2026年12月10日再確認）
     speed: "最短2時間（公式LP）／最短即日〜3日程度（公式トップ）",
     minAmount: 0,
     maxAmount: "公式に記載なし",
@@ -1121,7 +1121,7 @@ export const factoringCompanies: FactoringCompany[] = [
     name: "インボイスPay",
     nameKana: "いんぼいすぺい",
     slug: "invoice-pay",
-    fees: { min: 2.5, max: 10.0 }, // 公式「買取手数料は 2.5 % ～ 6 %」（実勢手数料）。公式資料PDF p.3 に赤字決算・設立1年未満等の場合は最大10%（2026年10月31日確認・2026年11月23日再確認）
+    fees: { min: 2.5, max: 10.0 }, // 公式「買取手数料は 2.5 % ～ 6 %」（実勢手数料）。公式資料PDF p.3 に赤字決算・設立1年未満等の場合は最大10%（2026年10月31日確認・2026年12月10日再確認）
     speed: "最短即日",
     minAmount: 200000,
     maxAmount: "上限なし",
