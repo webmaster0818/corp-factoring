@@ -879,7 +879,8 @@ export const factoringCompanies: FactoringCompany[] = [
     },
     requiredDocuments: ["請求書", "発注書または契約書", "売掛先の住所・連絡先", "銀行通帳（3か月分）"],
     url: "https://www.factoring-try-sko.co.jp/",
-    affiliateUrl: "https://px.a8.net/svt/ejp?a8mat=4B650J+4BEE5M+50EQ+5YJRM",
+    // 2026-12-10 A8 23381001（見積/契約）→ 23381002「法人限定」（申込）に差し替え。原稿のまま（tomomi-2 1580449199093186651）
+    a8Html: "<a href=\"https://px.a8.net/svt/ejp?a8mat=4B650J+47TSIY+50EQ+BWVTE\" rel=\"nofollow\">まずはお気軽にご相談を！【ファクタリングのTRY】</a> <img border=\"0\" width=\"1\" height=\"1\" src=\"https://www11.a8.net/0.gif?a8mat=4B650J+47TSIY+50EQ+BWVTE\" alt=\"\">",
     category: ["即日", "審査甘い"]
   },
   // ▼ 2026年10月31日 新規掲載12社（各社公式サイトで確認・p0_20261031/official/<slug>.json）。口コミ・評価は作らない。ASP計測リンクなし
