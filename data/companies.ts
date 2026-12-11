@@ -928,7 +928,7 @@ export const factoringCompanies: FactoringCompany[] = [
     name: "レバンタ",
     nameKana: "ればんた",
     slug: "levanta",
-    fees: { min: 4.0, max: 10.0 }, // 公式「レバンタの強み」手数料率4.0％～10.0％（2026年11月30日確認）
+    fees: { min: 4.0, max: 10.0 }, // 公式「レバンタの強み」手数料率4.0％～10.0％（2026年12月11日確認）
     speed: "最短即日（契約後最短10分で振込）",
     minAmount: 100000,
     maxAmount: "1億円（以上は相談可）",
@@ -956,7 +956,7 @@ export const factoringCompanies: FactoringCompany[] = [
     companyInfo: {
       established: "2023年7月",
       capital: "公式サイトでは確認できず",
-      address: "〒103-0001 東京都中央区日本橋小伝馬町7-10 エムジー小伝馬町ビル4F" // lebanta.com/company.html「所在地」（2026年11月30日確認）
+      address: "〒103-0001 東京都中央区日本橋小伝馬町7-10 エムジー小伝馬町ビル4F" // lebanta.com/company.html「所在地」（2026年12月11日確認）
     },
     requiredDocuments: ["決算書（法人）／確定申告書（個人事業主）", "請求書", "通帳コピー"],
     url: "https://www.lebanta.com/",
@@ -1161,7 +1161,7 @@ export const factoringCompanies: FactoringCompany[] = [
     name: "カイポケ早期入金",
     nameKana: "かいぽけそうきにゅうきん",
     slug: "kaipoke-early",
-    fees: { min: 0.96, max: 0 }, // 公式「手数料0.96%～」＋初回手数料5,000円・月額費用2,000円。上限率は公式に記載なし（2026年11月30日確認。articles/article-factoring-kaigo.md の10/30確認値と一致）
+    fees: { min: 0.96, max: 0 }, // 公式「手数料0.96%～」＋初回手数料5,000円・月額費用2,000円。上限率は公式に記載なし（2026年12月11日確認。articles/article-factoring-kaigo.md の10/30確認値と一致）
     speed: "最短5営業日（請求から）",
     minAmount: 0,
     maxAmount: "請求額の80%",
@@ -1187,7 +1187,7 @@ export const factoringCompanies: FactoringCompany[] = [
       "最短利用期間は3ヶ月",
       "入金は請求額の80%まで（残り20%は後日）",
       "一部都道府県では支払機関で債権譲渡ができず契約できない場合あり（障害者自立支援給付費も一部都道府県は不可）",
-      "国保連・社保との3社間の契約が中心（2社間は公式に記載なし・2026年11月30日確認）"
+      "国保連・社保との3社間の契約が中心（2社間は公式に記載なし・2026年12月11日確認）"
     ],
     companyInfo: {
       established: "2014年1月（運営: 株式会社エス・エム・エス フィナンシャルサービス）",
@@ -1561,7 +1561,7 @@ export const factoringCompanies: FactoringCompany[] = [
     name: "西日本ファクター",
     nameKana: "にしにほんふぁくたー",
     slug: "nishinihon-factor",
-    fees: { min: 2.8, max: 0 }, // 公式の地域サイト（nishinihonfactor-kansai.jp・nishinihonfactor-kumamoto.com）「西日本ファクターの買取手数料は2.8％〜」。同サイトの比較表は「2.8〜15％」だが、手数料表は30万〜100万円が「15％〜」と下限表記のため上限は採らない。本店サイト nishinihonfactor.jp には率の記載なし（2026年11月30日確認）。旧値 0（非公示）は地域サイトの見落とし
+    fees: { min: 2.8, max: 0 }, // 公式の地域サイト（nishinihonfactor-kansai.jp・nishinihonfactor-kumamoto.com）「西日本ファクターの買取手数料は2.8％〜」。同サイトの比較表は「2.8〜15％」だが、手数料表は30万〜100万円が「15％〜」と下限表記のため上限は採らない。本店サイト nishinihonfactor.jp には率の記載なし（2026年12月11日確認）。旧値 0（非公示）は地域サイトの見落とし
     speed: "最短即日（公式トップ・1,000万円まで）／最短1日（公式FAQ）",
     minAmount: 100000,
     maxAmount: "2社間1,000万円・3社間3,000万円",
