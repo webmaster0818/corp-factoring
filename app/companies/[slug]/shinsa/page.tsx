@@ -7,6 +7,7 @@ import { editorialVerifications } from "@/data/editorialVerification";
 import { getCompanyLead } from "@/data/companyLead";
 import { SUBPAGE_SLUGS, pickFacts } from "@/data/subPages";
 import { HOURS_LINK_SLUGS } from "@/data/hoursPages";
+import { SHINSA_OVERRIDE } from "@/data/subPageShinsaOverride";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { DEFAULT_OG_IMAGES } from "@/lib/og";
@@ -25,10 +26,11 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const company = getCompanyBySlug(slug);
   const row = feeIndex.find((r) => r.slug === slug);
   if (!company || !row || !SUBPAGE_SLUGS.includes(slug)) return { title: "ページが見つかりません" };
-  const title = `${company.name}の審査は？審査時間・必要書類・審査落ちの理由を公式確認`;
+  const ov = SHINSA_OVERRIDE[slug];
+  const title = ov?.title ?? `${company.name}の審査は？審査時間・必要書類・審査落ちの理由を公式確認`;
   const descriptionFull = `${company.name}の審査について、公式サイトで確認した審査時間・最短入金（${row.speed}）・必要書類・対象（${row.target}）・審査で見られる点を掲載しています。審査に通らなかった場合の次の手も解説します。`;
   const descriptionShort = `${company.name}の審査について、公式サイトで確認した審査時間・最短入金（${row.speed}）・必要書類・対象・審査で見られる点と、通らなかった場合の次の手を掲載しています。`;
-  const description = descriptionFull.length <= 160 ? descriptionFull : descriptionShort.length <= 160 ? descriptionShort : `${company.name}の審査について、公式サイトで確認した審査時間・必要書類・対象・審査で見られる点と、通らなかった場合の次の手を掲載しています。`;
+  const description = ov ? ov.description : descriptionFull.length <= 160 ? descriptionFull : descriptionShort.length <= 160 ? descriptionShort : `${company.name}の審査について、公式サイトで確認した審査時間・必要書類・対象・審査で見られる点と、通らなかった場合の次の手を掲載しています。`;
   return {
     title,
     description,
@@ -73,7 +75,8 @@ export default async function CompanyScreeningPage({ params }: { params: Promise
   // 確認日は事実の出典に書かれた日付を優先（事実ごとに再確認している会社があるため）
   const docDate = docFacts.map((f) => f.source.match(/\d{4}年\d{1,2}月\d{1,2}日/)?.[0]).find(Boolean) ?? ev.checkedAt;
   // 冒頭の即答は「審査時間 → 必要書類 → 対象 → 最短入金」の順（検索語「◯◯ 審査時間」「◯◯ 必要書類」に先に答える。2026-11-10 E4）
-  const answer = `${reviewTimeText}${
+  const ov = SHINSA_OVERRIDE[slug];
+  const answer = ov?.answer ?? `${reviewTimeText}${
     docText ? `必要書類は、公式表示で「${docText}」です。` : "必要書類は公式サイトで確認できた範囲では明示されていません。"
   }対象は「${row.target}」、最短入金は公式表示で「${row.speed}」です。（公式サイト・${docDate}確認）`;
 
@@ -88,13 +91,14 @@ export default async function CompanyScreeningPage({ params }: { params: Promise
     .slice(0, 5);
 
   const faqs = [
-    { question: `${company.name}の審査にかかる時間は？`, answer: timeFacts.length ? timeFacts.map((f) => `${f.label}：${f.value}`).join("。") + `（${ev.checkedAt}確認）` : `${company.name}の審査時間は、公式サイトで確認できた範囲では明示されていません。最短入金の公式表示は「${row.speed}」です。` },
+    { question: `${company.name}の審査にかかる時間は？`, answer: ov ? ov.timeFaqAnswer : timeFacts.length ? timeFacts.map((f) => `${f.label}：${f.value}`).join("。") + `（${ev.checkedAt}確認）` : `${company.name}の審査時間は、公式サイトで確認できた範囲では明示されていません。最短入金の公式表示は「${row.speed}」です。` },
     { question: `${company.name}の審査に必要な書類は？`, answer: docText ? `公式表示では「${docText}」です（${docFacts.map((f) => f.source).join("／")}）。審査の状況によって追加の書類を求められる場合があります。` : `${company.name}の必要書類は、公式サイトで確認できた範囲では明示されていません。申込前に問い合わせて確認してください。` },
-    { question: `個人事業主でも${company.name}の審査を受けられますか？`, answer: `${company.name}の対象は、公式表示で「${row.target}」です（${ev.checkedAt}確認）。` },
+    { question: `個人事業主でも${company.name}の審査を受けられますか？`, answer: ov?.kojinFaqAnswer ?? `${company.name}の対象は、公式表示で「${row.target}」です（${ev.checkedAt}確認）。` },
     {
       question: `${company.name}の審査に落ちたらどうすればよいですか？`,
       answer: `ファクタリングの審査では、利用者本人よりも売掛先（請求書の支払い元）の信用力と、請求書の取引の実在性が重く見られるのが一般的です。断られた場合は、別の売掛先の請求書で申し込む、3社間ファクタリングを検討する、対象や金額の条件が合う別の会社に申し込む、といった方法があります。同じ請求書を複数の会社に同時に譲渡することはできません。`,
     },
+    ...(ov?.extraFaqs ?? []),
   ];
 
   const lastmod = getLastmod(`/companies/${slug}/shinsa/`);
@@ -147,7 +151,7 @@ export default async function CompanyScreeningPage({ params }: { params: Promise
           <Link href="/" className="hover:underline">ホーム</Link> ＞{" "}
           <Link href={`/companies/${slug}/`} className="hover:underline">{company.name}</Link> ＞ 審査
         </nav>
-          <h1 className="text-[24px] sm:text-[30px] font-bold text-ink leading-[1.45] tracking-[0.01em]">{company.name}の審査（審査時間・必要書類・審査落ちの理由）</h1>
+          <h1 className="text-[24px] sm:text-[30px] font-bold text-ink leading-[1.45] tracking-[0.01em]">{ov ? ov.h1 : <>{company.name}の審査（審査時間・必要書類・審査落ちの理由）</>}</h1>
           <p className="mt-3 text-xs text-gray-500 num">
           {lastmod ? `更新日：${toJaDate(lastmod)}／` : ""}公式情報の編集部確認日：{ev.checkedAt}
         </p>
@@ -160,6 +164,34 @@ export default async function CompanyScreeningPage({ params }: { params: Promise
           <p className="mt-1 text-sm leading-relaxed text-gray-800">{answer}</p>
         </div>
         <SubPageIntroBox slug={slug} kind="shinsa" />
+
+        {ov?.tables.map((tb) => (
+          <section key={tb.heading} className="mt-8">
+            <h2 className="section-title section-title-sm">{tb.heading}</h2>
+            {tb.intro && <p className="mt-3 text-sm leading-relaxed text-gray-800">{tb.intro}</p>}
+            <div className="mt-3 overflow-x-auto rounded-lg border border-gray-200">
+              <table className="w-full min-w-[520px] text-sm">
+                <thead>
+                  <tr className="border-b-2 border-gray-200 bg-gray-50">
+                    {tb.head.map((h) => (
+                      <th key={h} className="px-3 py-2.5 text-left font-bold text-gray-700">{h}</th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {tb.rows.map((cells) => (
+                    <tr key={cells[0]} className="border-b border-gray-100 last:border-0 align-top">
+                      {cells.map((c, i) => (
+                        <td key={i} className={`px-3 py-2.5 text-gray-800${i === 0 ? " font-bold" : ""}`}>{c}</td>
+                      ))}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="mt-2 text-xs leading-relaxed text-gray-500">{tb.note}</p>
+          </section>
+        ))}
 
         {ochitaHtml && (
           <section id={SHINSA_OCHITA_ANCHOR} className="mt-8 scroll-mt-20">
