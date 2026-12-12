@@ -132,7 +132,7 @@ export const HOURS_CHECKED_AT: { [slug: string]: string } = {
   "minna-factoring": "2026年12月1日",
   "yen-today": "2026年11月1日",
   "ebank": "2026年11月1日",
-  "invoice-factor": "2026年11月1日",
+  "invoice-factor": "2026年12月12日",
   "safe-trust": "2026年11月1日",
   "ace-trust": "2026年11月1日",
   "msfj": "2026年11月29日",
