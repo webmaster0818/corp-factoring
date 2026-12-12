@@ -146,6 +146,7 @@ A: 回収困難となった売掛金債権等の額と、納付済み掛金総�
 ---
 
 ## 関連記事
+- [手形の不渡りとは｜1回目・2回目で起きることと受け取った側の対応](/articles/article-tegata-fuwatari/)
 
 - [ファクタリング後に売掛先が倒産した場合のリスクと対処法](/articles/article-factoring-urikakesaki-tousan/)
 - [売掛保証（保証ファクタリング）の比較](/articles/article-urikake-hosho-hikaku/)

@@ -151,6 +151,7 @@ A. 税金滞納自体は、手数料に影響しないケースが多いとい�
 ## 関連記事
 
 以下の記事もあわせてご覧ください。
+- [換価の猶予とは｜申請期限・必要書類と延滞税の差](/articles/article-kanka-no-yuyo/)
 
 - [ファクタリングとは？仕組みをわかりやすく解説](/articles/article-factoring-toha/)
 - [ファクタリングの審査基準と通過率を上げるポイント](/articles/article-factoring-shinsa/)

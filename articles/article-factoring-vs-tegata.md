@@ -185,3 +185,11 @@ A: 一部のファクタリング会社が「でんさいファクタリング�
 
 **Q: 個人事業主でも手形割引を利用できますか？**
 A: 銀行系の手形割引は法人が中心ですが、手形を保有していれば個人事業主も利用できます。ただし、個人事業主には[ファクタリング](/articles/article-factoring-kojin-jigyonushi/)のほうが利用しやすい場合が多いといえます。
+
+---
+
+## 関連記事
+
+- [約束手形の廃止はいつから｜金融機関別の最終振出期限の集計](/articles/article-yakusoku-tegata-haishi/)
+- [手形の不渡りとは](/articles/article-tegata-fuwatari/)
+- [融通手形とは](/articles/article-yuzu-tegata/)
