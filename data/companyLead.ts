@@ -1174,6 +1174,7 @@ export const companyLeads: { [slug: string]: CompanyLead } = {
       "電話番号・受付時間、手数料0.5%〜、最短2時間、審査通過率98%以上、全国対応、調達可能額「無制限」と契約方法の表示は2026年12月12日に公式LPで再確認し、変更がないことを確認しました。公式の会社概要には、電話のほかFAX（03-6912-9676）とメール（lp@invoice-factor.jp）の連絡先も載っています（12月12日確認）。",
     ],
     checkedAt: "2026年12月12日",
+    sourcesCheckedAt: "2026年10月27日", // 第三者サイト（FundBridge・ファクログ）の掲載状況を確認した日（FundBridge は12/2 に件数のみ再確認）。公式の確認日 checkedAt とは別
     sources: [
       { site: "FundBridge", url: "https://fundbridge.jp/factoring/invoice-factor/", note: "19件（2026年10月27日確認・12月2日に再確認）" },
       { site: "ファクログ", url: "https://faclog.jp/factor/invoice-factor", note: "口コミ0件（会社情報のみ掲載。2026年10月27日確認）" },
