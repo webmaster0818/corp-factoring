@@ -105,3 +105,4 @@ A: 民法上は可能です。ただし、ファクタリング会社が売掛�
 - [ファクタリング 二重譲渡 リスク](/articles/article-factoring-nijuujouto/)
 - [ファクタリング 債権譲渡登記](/articles/article-factoring-saiken-touki/)
 - [ファクタリング 将来債権](/articles/article-factoring-shourai-saiken/)
+- [重畳的債務引受（併存的債務引受）とは](/articles/article-heizonteki-saimu-hikiuke/)

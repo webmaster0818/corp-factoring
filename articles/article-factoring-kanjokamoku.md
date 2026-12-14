@@ -245,3 +245,4 @@ A: 各取引を個別に仕訳することが原則です。ただし、同月�
 ## 関連記事
 
 - [受取手形とは｜仕訳・割引や裏書の処理](/articles/article-uketori-tegata/)
+- [買掛金とは｜売掛金・未払金との違いと仕訳例](/articles/article-kaikakekin/)
