@@ -17,7 +17,7 @@ export const approvalRates: { [slug: string]: ApprovalRate } = {
   "best-factor": { value: 92.2, label: "92.2%", sourceUrl: "https://bestfactor.jp/", checkedAt: "2026年11月6日" },
   "mentor-capital": { value: 92, label: "92%（2023年1月〜12月実績）", sourceUrl: "https://mentor-capital.jp/", checkedAt: "2026年11月6日" },
   "urikakedo": { value: 92, label: "92%超", sourceUrl: "https://urikakedo.com/question", checkedAt: "2026年11月6日" },
-  "no1": { value: 95, label: "95%以上", sourceUrl: "https://no1service.co.jp/factoring-service/", checkedAt: "2026年11月6日" },
+  // no1：公式に「95%以上」の表示はあるが、2026-12-14 同社の希望（根拠の確認できない数値は控えてほしい）で外した
   "ebank": { value: 90, label: "90%以上", sourceUrl: "https://tomodachi-my.com/", checkedAt: "2026年11月6日" },
   "safe-trust": { value: 90, label: "90%以上", sourceUrl: "https://safe-trust.co.jp/", checkedAt: "2026年11月6日" },
   "msfj": { value: 90, label: "90％以上", sourceUrl: "https://www.msfj.co.jp/lp2/", checkedAt: "2026年11月29日" },
