@@ -438,7 +438,7 @@ export const conditionFacts: { [slug: string]: Partial<Record<ConditionFactKey, 
     kaigo: {"value": "公式に記載なし", "source": "https://kkt-inc.co.jp/qa/", "checkedAt": "2026年12月4日"},
   },
   "coolpay": {
-    donichi: {"value": "公式に記載なし", "source": "https://coolpay.jp/", "checkedAt": "2026年12月3日"},
+    donichi: {"value": "可", "source": "https://coolpay.jp/", "checkedAt": "2026年12月14日", "quote": "Ｑ 土日祝日は営業していますか？また入金はされますか？ Ａ 土日・祝日も審査と入金を行っています（年末年始は除きます）。但し、追加の審査が発生するなどした場合は、入金できない場合もございます。", "note": "公式トップのよくあるご質問。年末年始は除く（運営会社 株式会社エムライズの2026〜2027年の年末年始休業は2026年12月31日〜2027年1月3日・運営会社のお知らせ 2026年12月3日付）。電話窓口・受付時間の記載なし"},
     nisha: {"value": "公式に記載なし", "source": "https://coolpay.jp/", "checkedAt": "2026年12月3日", "quote": "CoolPayから取引先に連絡することは原則としてございません。ただし、弊社への振込が遅れる場合には、取引先に連絡させていただくことがあります。（「2社間」の表記なし）", "note": "取引先への連絡は原則なしと記載するが、2社間ファクタリングとの表記はない"},
     sansha: {"value": "公式に記載なし", "source": "https://coolpay.jp/", "checkedAt": "2026年12月3日"},
     kessansho: {"value": "一覧に記載なし", "source": "https://coolpay.jp/guide/1-2/", "checkedAt": "2026年12月3日", "quote": "提出が必要な書類（初回利用時） 取引先に送付済の請求書 連絡先等の情報 顔写真付き身分証明証 … 保有する全銀行口座の入出金明細直近3ヶ月分 ※上記以外にも資料等の提出をお願いする場合がありますので、予めご了承ください。"},
