@@ -33,7 +33,7 @@ const NAME_ALIAS: { [slug: string]: string } = {
 const PAGE_UPDATED_OVERRIDE: { [slug: string]: [string, string] } = {
   pmg: ["2026年11月27日", "2026-11-27"],
   "mf-earlypayment": ["2026年12月3日", "2026-12-03"],
-  kkt: ["2026年12月4日", "2026-12-04"],
+  kkt: ["2026年12月14日", "2026-12-14"],
   "jigyoshikin-agent": ["2026年12月4日", "2026-12-04"],
   "be-trading": ["2026年10月29日", "2026-10-29"],
   paytner: ["2026年10月28日", "2026-10-28"],
@@ -59,6 +59,23 @@ const PAGE_UPDATED_OVERRIDE: { [slug: string]: [string, string] } = {
   "fps-medical": ["2026年11月10日", "2026-11-10"],
   "progress": ["2026年11月10日", "2026-11-10"],
   "jbl": ["2026年11月10日", "2026-11-10"],
+};
+
+// 電話番号そのもので検索されている会社は、title・description・冒頭で「どこの番号か」に先に答える（公式に載っている番号のみ）
+// kkt：「0120 555 161」で表示（GSC 2026年11月14日〜12月11日・82表示・10.1位）。番号は公式トップ・会社概要・よくある質問で2026年12月14日確認
+const PHONE_SEARCH: { [slug: string]: { title: string; description: string; prefix: string; faq: { question: string; answer: string } } } = {
+  kkt: {
+    title: "0120-555-161はKKT株式会社（ファクタリング）の電話番号｜営業時間 平日9:30〜19:00・土日祝の対応【公式確認】",
+    description:
+      "0120-555-161は、東京都新宿区四谷のファクタリング会社 KKT株式会社のフリーダイヤルです（公式サイトの会社概要に記載）。受付は平日9:30〜19:00で、土日祝は申込みの受付のみ・審査と入金は翌営業日。平日17時までに書類3点がそろえば最短当日入金（2026年12月14日確認）。",
+    prefix:
+      "0120-555-161は、KKT株式会社（東京都新宿区四谷1-18-6 四谷プラザビル7F）のフリーダイヤルです。公式サイトの会社概要に「フリーダイヤル：0120-555-161」「営業時間 平日9:30〜19:00（土日祝を除く）」と載っていて、代表電話は03-6709-8692です（2026年12月14日確認）。",
+    faq: {
+      question: "0120-555-161はどこの電話番号ですか？",
+      answer:
+        "ファクタリング会社のKKT株式会社（東京都新宿区四谷）のフリーダイヤルです。公式サイトの会社概要・トップ・よくある質問に載っていて、よくある質問は申込み方法として見積りフォーム・電話（0120-555-161）・LINEを挙げ、「急ぎの場合はお電話が確実です」としています。電話の受付は平日9:30〜19:00で、土日祝は申込みの受付のみ、審査と入金は翌営業日です（2026年12月14日確認）。",
+    },
+  },
 };
 
 // 冒頭の即答に足す、会社ごとの公式確認値（受付手段・時間外の扱い）。公式に書かれていることだけを書く
@@ -101,8 +118,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!company || !SLUGS.includes(slug)) return { title: "ページが見つかりません" };
   const h = getCompanyDetails(slug).operatingHours;
   const checkedAt = HOURS_CHECKED_AT[slug] ?? "";
-  const title = `${NAME_ALIAS[slug] ?? company.name}の営業時間・受付時間は？土日祝の対応も${titleLabel(checkedAt)}`;
-  const description = `${NAME_ALIAS[slug] ?? company.name}の受付時間は公式表示で「${h.weekdays}」。公式サイトで確認した営業時間、土日祝の扱い、営業時間外の申込の扱い、他社との受付時間の比較を掲載しています。掲載情報には確認日を記載しています。`;
+  const title = PHONE_SEARCH[slug]?.title ?? `${NAME_ALIAS[slug] ?? company.name}の営業時間・受付時間は？土日祝の対応も${titleLabel(checkedAt)}`;
+  const description = PHONE_SEARCH[slug]?.description ?? `${NAME_ALIAS[slug] ?? company.name}の受付時間は公式表示で「${h.weekdays}」。公式サイトで確認した営業時間、土日祝の扱い、営業時間外の申込の扱い、他社との受付時間の比較を掲載しています。掲載情報には確認日を記載しています。`;
   return {
     title,
     description,
@@ -159,7 +176,7 @@ export default async function CompanyHoursPage({ params }: { params: Promise<{ s
   const phone = factPhones.length === 1 ? factPhones[0] : factPhones.length === 0 && hoursPhones.length === 1 ? hoursPhones[0] : undefined;
   const phoneFact = phone ? hoursFacts.find((f) => f.value.includes(phone)) : undefined;
   const phoneDate = phoneFact?.source.match(/\d{4}年\d{1,2}月\d{1,2}日/)?.[0] ?? checkedAt;
-  const baseAnswer = `${company.name}の受付時間は公式表示で「${h.weekdays}」です。${weekendSentence}${ANSWER_EXTRA[slug] ?? ""}`;
+  const baseAnswer = `${PHONE_SEARCH[slug]?.prefix ?? ""}${company.name}の受付時間は公式表示で「${h.weekdays}」です。${weekendSentence}${ANSWER_EXTRA[slug] ?? ""}`;
   const showPhone = Boolean(phone && !baseAnswer.includes(phone));
   // 確認日が営業時間と同じなら文末の確認日にまとめ、違う場合は電話番号の文に自分の確認日を付けて後ろに置く
   const answer =
@@ -187,6 +204,7 @@ export default async function CompanyHoursPage({ params }: { params: Promise<{ s
     : `即日入金の可否・締切時刻は公式サイトでは確認できませんでした（${checkedAt}時点）。公式サイトで直接ご確認ください。`;
 
   const faqs = [
+    ...(PHONE_SEARCH[slug] ? [PHONE_SEARCH[slug].faq] : []),
     { question: `${company.name}の営業時間・受付時間は？`, answer },
     {
       question: `${company.name}は土日祝も対応していますか？`,
@@ -229,7 +247,7 @@ export default async function CompanyHoursPage({ params }: { params: Promise<{ s
   const [pageUpdated, pageUpdatedIso] =
     PAGE_UPDATED_OVERRIDE[slug] ??
     (HOURS_ADDED_20261101.includes(slug) ? ["2026年11月1日", "2026-11-01"] : [PAGE_UPDATED, PAGE_UPDATED_ISO]);
-  const pageTitle = `${displayName}の営業時間・受付時間は？土日祝の対応も${titleLabel(checkedAt)}`;
+  const pageTitle = PHONE_SEARCH[slug]?.title ?? `${displayName}の営業時間・受付時間は？土日祝の対応も${titleLabel(checkedAt)}`;
 
   const articleLd = {
     "@context": "https://schema.org",
