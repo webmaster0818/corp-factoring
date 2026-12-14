@@ -557,6 +557,12 @@ export default function CompanyPage({
                     ))}
                   </p>
                 )}
+                {sec.affiliateHtml && (
+                  <p className="mt-3 flex flex-wrap items-center gap-2 text-sm">
+                    <span className="border border-gray-400 text-gray-600 font-semibold px-1.5 rounded-sm text-[10px] leading-4 shrink-0">PR</span>
+                    <span className="a8-inline" dangerouslySetInnerHTML={{ __html: sec.affiliateHtml }} />
+                  </p>
+                )}
                 {sec.links && sec.links.length > 0 && (
                   <p className="mt-2 text-sm">
                     {sec.links.map((l, i) => (

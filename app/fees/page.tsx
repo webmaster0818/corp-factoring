@@ -174,11 +174,12 @@ export default async function FeesPage() {
               <div className="rounded-lg border border-gray-200 bg-gray-50 p-4 text-sm text-gray-700 mb-6">
                 <ul className="space-y-1.5 list-disc pl-5">
                   <li><strong>並びの基準：</strong>各社の公式サイトに表示された2社間ファクタリングの手数料の下限の率が低い順です。同じ率の会社は当サイトの掲載順で、順位やおすすめではありません。</li>
-                  <li><strong>母数：</strong>当サイト掲載の{FEE_COMPANY_COUNT}社。そのうち2社間手数料の下限の率を公表している31社（一律の率の会社を除く）の中で、下限が2%未満だった{LOW_FEE2.length}社です。</li>
+                  <li><strong>母数：</strong>2026年11月10日時点の当サイト掲載59社。そのうち2社間手数料の下限の率を公表している31社（一律の率の会社を除く）の中で、下限が2%未満だった{LOW_FEE2.length}社です。</li>
                   <li><strong>含めていない会社：</strong>一律の率の会社（ペイトナー・ラボル・バイオン・Chatwork 先払い。いずれも一律10%）、公式内でページによって下限の表示が異なる会社（例：建設Payはサイトに1%〜、運営会社の自社サイトに2%〜）、率を公表していない会社、2社間の手数料の記載がない会社。</li>
                   <li><strong>確認日：</strong>{LOW_FEE2_CHECKED}に{LOW_FEE2.length}社の公式サイトで下限の表示を確認しました。2社間・3社間の欄は当サイトの記録（下の一覧と同じ）です。</li>
                   <li>区分の方法は「<Link href="/articles/article-factoring-koushiki-data/" className="text-blue-600 underline">ファクタリング会社59社の公式表示の集計</Link>」の表1（2社間手数料の下限の分布）と同じです。</li>
                   <li>2026年12月10日に掲載した<Link href="/companies/faclabo/" className="text-blue-600 underline">FacLabo</Link>は{FEE_COMPANY_COUNT}社の集計に入れていません（公式のよくある質問では2社間10〜20%程度・3社間1〜9%程度が目安）。</li>
+                  <li>2026年12月14日に掲載した5社（<Link href="/companies/nihon-shikin-shien/" className="text-blue-600 underline">日本資金支援センター</Link>・<Link href="/companies/sankyo-service/" className="text-blue-600 underline">三共サービス</Link>・<Link href="/companies/fiks/" className="text-blue-600 underline">FIKS</Link>・<Link href="/companies/kyoei-support/" className="text-blue-600 underline">共栄サポート</Link>・<Link href="/companies/sokumo/" className="text-blue-600 underline">SoKuMo</Link>）は、下の一覧には載せていますが、この表と59社の集計には入れていません（公式表示の2社間の下限はSoKuMoが1%〜、日本資金支援センター・FIKS・共栄サポートが2%〜、三共サービスが8%〜。2026年12月14日確認）。</li>
                 </ul>
               </div>
 
