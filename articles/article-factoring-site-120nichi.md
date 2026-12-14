@@ -189,3 +189,4 @@ A: 当サイトの確認データでは、OLTA・FREENANCE・みんなのファ�
 - [ファクタリングと取適法（旧下請法）](/articles/article-factoring-shitaukehou/)
 - [ファクタリングとでんさいの違い](/articles/article-factoring-vs-densai/)
 - [ファクタリングと手形割引の違い](/articles/article-factoring-vs-tegata/)
+- [手形サイトとは](/articles/article-tegata-site/)

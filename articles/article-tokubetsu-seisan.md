@@ -124,3 +124,4 @@ A: 個別の事案によります。裁判所は、協定が債権者の一般�
 - [売掛金が回収不能になったときの対処](/articles/article-urikakekin-kaishu-funou/)
 - [貸倒引当金とは](/articles/article-kashidaore-hikiatekin/)
 - [ファクタリング会社が倒産したら](/articles/article-factoring-gaisha-tousan/)
+- [私的整理とは](/articles/article-shiteki-seiri/)

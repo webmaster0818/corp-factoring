@@ -113,6 +113,7 @@ A: 2026年12月13日時点で、財務諸表等規則と会社計算規則には
 ## 関連記事
 
 - [約束手形の廃止はいつから](/articles/article-yakusoku-tegata-haishi/)
+- [手形の取立てとは](/articles/article-tegata-toritate/)
 - [手形の不渡りとは｜1回目・2回目で起きること](/articles/article-tegata-fuwatari/)
 - [ファクタリングの勘定科目・仕訳方法](/articles/article-factoring-kanjokamoku/)
 - [ファクタリングとでんさいの違いを比較](/articles/article-factoring-vs-densai/)
