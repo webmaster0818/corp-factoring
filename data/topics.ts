@@ -176,6 +176,7 @@ export const topics: Topic[] = [
         slugs: [
           "article-kojin-shikin-chotatsu",
           "article-sogyo-yushi",
+          "article-kariire-risoku-keisan",
         ],
       },
       {
@@ -318,6 +319,8 @@ export const topics: Topic[] = [
           "article-tokubetsu-seisan",
           "article-heizonteki-saimu-hikiuke",
           "article-shiteki-seiri",
+          "article-keiei-safety-kyosai",
+          "article-saiken-kaishu-gyousha",
           "article-factoring-gaisha-tousan",
         ],
       },
@@ -330,6 +333,7 @@ export const topics: Topic[] = [
           "article-shikin-short-taisaku",
           "article-kanka-no-yuyo",
           "article-souki-keiei-kaizen-keikaku",
+          "article-nintei-shien-kikan",
           "article-gaichuhi-haraenai",
         ],
       },
@@ -354,6 +358,7 @@ export const topics: Topic[] = [
           "article-unten-shikin-keisan",
           "article-tegata-site",
           "article-tegata-toritate",
+          "article-assyuku-kicho-hojokin",
         ],
       },
     ],

@@ -110,7 +110,7 @@
 
 出典：[中小機構「経営セーフティ共済とは」](https://www.smrj.go.jp/kyosai/tkyosai/features/index.html)（2026年11月19日確認）
 
-いずれも加入していることが前提の制度です。加入の条件や借入れの要件の詳細は、中小機構の案内でご確認ください。
+いずれも加入していることが前提の制度です。加入の条件や借入れの要件の詳細は、中小機構の案内でご確認ください。経営セーフティ共済の加入資格・借入条件・解約手当金は[経営セーフティ共済とは](/articles/article-keiei-safety-kyosai/)で整理しています。
 
 ### 売上債権の保証（保証ファクタリング）
 
@@ -154,3 +154,4 @@ A: 回収困難となった売掛金債権等の額と、納付済み掛金総�
 - [資金ショート対策と資金繰り表](/articles/article-shikin-short-taisaku/)
 - [貸倒引当金とは｜法人税で繰り入れできる法人と法定繰入率](/articles/article-kashidaore-hikiatekin/)
 - [特別清算とは｜破産との違いと取引先が特別清算に入ったときの売掛金](/articles/article-tokubetsu-seisan/)
+- [債権回収業者（サービサー）とは](/articles/article-saiken-kaishu-gyousha/)

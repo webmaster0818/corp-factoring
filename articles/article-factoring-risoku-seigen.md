@@ -110,5 +110,6 @@ A: 不要です。貸金業の登録をしている「ファクタリング会�
 ## 関連記事
 
 - [ファクタリングは違法か・違法業者の見分け方](/articles/article-factoring-ihou/)
+- [借入の利息の計算方法](/articles/article-kariire-risoku-keisan/)
 - [ファクタリング 貸金業法](/articles/article-factoring-kashikingyou/)
 - [ファクタリング 訴訟 裁判例](/articles/article-factoring-soshou/)

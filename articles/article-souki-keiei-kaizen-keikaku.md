@@ -116,6 +116,7 @@ A: 本社・事業所などがある都道府県の中小企業活性化協議�
 ## 関連記事
 
 - [私的整理とは](/articles/article-shiteki-seiri/)
+- [認定経営革新等支援機関とは](/articles/article-nintei-shien-kikan/)
 - [運転資金の計算方法](/articles/article-unten-shikin-keisan/)
 - [信用保証協会とは](/articles/article-shinyou-hoshou-kyoukai/)
 - [支払いが間に合わない時の初動](/articles/article-shiharai-maniawanai/)
