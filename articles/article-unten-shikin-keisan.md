@@ -136,3 +136,4 @@ A: J-Net21は、決算ごとに前回と比べ、月次決算を行っている�
 - [ファクタリングで資金繰りを改善する方法](/articles/article-factoring-shikinguri/)
 - [当座貸越とは｜仕組みと金利の平均](/articles/article-touza-kashikoshi/)
 - [運転資金の融資｜公庫・保証付き融資の限度額と返済期間](/articles/article-unten-shikin-yushi/)
+- [資金繰りとは](/articles/article-shikinguri-toha/)

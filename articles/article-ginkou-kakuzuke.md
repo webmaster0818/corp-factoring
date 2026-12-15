@@ -154,3 +154,4 @@ A: 格付けの制度は銀行ごとに定めるため、同じ会社でも異�
 - [銀行融資の審査で見られる点と必要書類](/articles/article-ginkou-yushi-shinsa/)
 - [赤字経営とは](/articles/article-akaji-keiei/)
 - [早期経営改善計画策定支援とは](/articles/article-souki-keiei-kaizen-keikaku/)
+- [借入依存度とは](/articles/article-kariire-izondo/)

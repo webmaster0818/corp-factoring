@@ -141,3 +141,4 @@ A: 利益がない期間は計算上の返済能力が小さくなりますが�
 - [運転資金の融資](/articles/article-unten-shikin-yushi/)
 - [信用保証協会とは](/articles/article-shinyou-hoshou-kyoukai/)
 - [銀行融資の審査で見られる点と必要書類](/articles/article-ginkou-yushi-shinsa/)
+- [借入依存度とは｜規模別・業種別の実データ](/articles/article-kariire-izondo/)

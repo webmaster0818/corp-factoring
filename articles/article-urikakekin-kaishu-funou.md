@@ -156,3 +156,4 @@ A: 回収困難となった売掛金債権等の額と、納付済み掛金総�
 - [特別清算とは｜破産との違いと取引先が特別清算に入ったときの売掛金](/articles/article-tokubetsu-seisan/)
 - [債権回収業者（サービサー）とは](/articles/article-saiken-kaishu-gyousha/)
 - [不良債権とは｜3つの区分の定義と全国銀行の残高](/articles/article-furyou-saiken/)
+- [債権回収の弁護士費用｜日弁連の調査と裁判所の手数料](/articles/article-saiken-kaishu-bengoshi-hiyou/)

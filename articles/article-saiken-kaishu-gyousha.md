@@ -112,3 +112,4 @@ A: 商号中に「債権回収」の文字を使う義務があり、債権回�
 - [ファクタリングと利息制限法の関係](/articles/article-factoring-risoku-seigen/)
 - [違法なファクタリングの見分け方](/articles/article-factoring-ihou/)
 - [経営セーフティ共済とは](/articles/article-keiei-safety-kyosai/)
+- [債権回収の弁護士費用](/articles/article-saiken-kaishu-bengoshi-hiyou/)

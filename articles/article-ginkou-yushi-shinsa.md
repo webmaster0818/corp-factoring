@@ -137,3 +137,4 @@ A: 再度の相談を一律に禁じる規定は、今回確認した資料に�
 - [プロパー融資とは](/articles/article-proper-yushi/)
 - [運転資金の融資](/articles/article-unten-shikin-yushi/)
 - [ファクタリングと銀行融資の違い](/articles/article-factoring-vs-ginkou/)
+- [銀行融資の担保とは｜抵当権と根抵当権の違い](/articles/article-ginkou-tanpo/)
