@@ -6,11 +6,40 @@ import { Footer } from "@/components/Footer";
 import { factoringCompanies, type FactoringCompany } from "@/data/companies";
 import { AREAS, AREA_SLUGS, AREA_CHECKED_AT, type AreaDef, type AreaSlug, type AreaCompanyEntry } from "@/data/areaOffices";
 import { getConditionRows } from "@/data/conditions";
+import { feeIndex } from "@/data/feeIndex";
 import { DEFAULT_OG_IMAGES } from "@/lib/og";
 
 const SITE = "https://corp-factoring.com";
 const TOTAL = factoringCompanies.length;
 const collator = new Intl.Collator("ja");
+// 東京の集計の母数：所在地を確認した2026年11月12日時点の掲載社数（その後に掲載した会社は含めない）
+const TOKYO_BASE = 59;
+
+// 一覧表用：公式表示から（ ）の補足を除いた短い表記。補足と確認日は /fees/ と会社ページにある
+const short = (text: string) => {
+  let t = text;
+  for (let prev = ""; prev !== t; ) {
+    prev = t;
+    t = t.replace(/（[^（）]*）/g, "");
+  }
+  return /^[―—\-\s]*$/.test(t) ? "記載なし" : t.trim();
+};
+
+// 東京だけに出すよくある質問（画面表示と構造化データで共用）
+const TOKYO_FAQS = [
+  {
+    q: "東京のファクタリング会社は、来店しないと契約できませんか？",
+    a: "来店が必要とは限りません。上の比較表の「オンライン契約」が「可」の会社は、来店せずに契約まで進められると公式サイトに記載しています。対面で相談したい場合は、来店の受付の有無と予約の要否を、申込み前に会社へ確認してください。",
+  },
+  {
+    q: "東京都の外にある事業者も、東京の会社を利用できますか？",
+    a: "オンラインや郵送で契約できる会社なら、所在地が離れていても申し込めます。対応地域を限っている会社もあるため、会社ページか公式サイトで対象地域を確認してください。",
+  },
+  {
+    q: "東京の会社を選ぶとき、何を比べればよいですか？",
+    a: "2社間か3社間かを決めたうえで、同じ請求書で見積もりを取り、手数料と付随費用を引いた受取額、入金日、償還請求権の有無を比べます。公式サイトの「〜」は下限の表示なので、実際の率は見積書で確かめてください。",
+  },
+];
 
 type Row = AreaCompanyEntry & { company: FactoringCompany; isHead: boolean };
 
@@ -49,6 +78,7 @@ function getArea(slug: string): AreaDef | undefined {
 }
 
 function titleOf(area: AreaDef, n: number) {
+  if (area.slug === "tokyo") return `東京のファクタリング会社${n}社を比較｜手数料・最短入金と本社・支店の住所を公式で確認`;
   return `${area.name}に拠点があるファクタリング会社${n}社｜本社・支店の所在地を公式で確認`;
 }
 
@@ -56,6 +86,8 @@ function descriptionOf(area: AreaDef) {
   const s = summary(area);
   const names = s.rows.slice(0, 3).map((r) => r.company.name).join("・");
   const top = s.wards.slice(0, 2).map(([w, n]) => `${w}${n}か所`).join("・");
+  if (area.slug === "tokyo")
+    return `東京都に本社・支店があるファクタリング会社${s.rows.length}社を、2社間の手数料・最短入金・オンライン契約の可否で比較できます。拠点は${top}が多く、住所は各社の公式サイトで確認しました（${AREA_CHECKED_AT}）。来店なしで契約できる会社も表で分かります。`;
   return `当サイト掲載${TOTAL}社のうち、${area.scope}に本社・支社・支店・営業所などがあると公式サイトで確認できた${s.rows.length}社（本社・所在地${s.head.length}社、支社・営業所など${s.branch.length}社）を、公式表記の住所と出典を掲載。${names}など。拠点は${top}が多い（${AREA_CHECKED_AT}確認）。`;
 }
 
@@ -127,6 +159,21 @@ export default async function AreaPage({ params }: { params: Promise<{ area: str
   const online = getConditionRows("article-online-factoring")?.rows.length ?? 0;
   const others = AREA_SLUGS.filter((a) => a !== area.slug).map((a) => AREAS[a]);
   const url = `${SITE}/area/${area.slug}/`;
+  const isTokyo = area.slug === "tokyo";
+  const compare = isTokyo
+    ? s.rows.map((r) => {
+        const fee = feeIndex.find((x) => x.slug === r.slug);
+        if (!fee) throw new Error(`feeIndex: unknown slug ${r.slug}`);
+        const wards = Array.from(new Set(r.offices.map((o) => o.address.match(area.wardPattern)?.[1]).filter(Boolean)));
+        return { r, fee, wards: wards.join("・") };
+      })
+    : [];
+  const onlineOk = compare.filter((x) => /^可/.test(x.fee.online)).length;
+  const faqJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: TOKYO_FAQS.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+  };
   const multi = s.rows.filter((r) => r.offices.length > 1);
 
   const breadcrumbJsonLd = {
@@ -155,6 +202,7 @@ export default async function AreaPage({ params }: { params: Promise<{ area: str
     <div className="min-h-screen bg-white">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListJsonLd) }} />
+      {isTokyo && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />}
       <Header />
 
       <div className="bg-soft">
@@ -173,10 +221,11 @@ export default async function AreaPage({ params }: { params: Promise<{ area: str
         <div className="max-w-5xl mx-auto px-4 sm:px-6">
           <p className="page-label mb-3">地域別｜{area.scope}（{AREA_CHECKED_AT}に各社の公式サイトで確認）</p>
           <h1 className="text-[24px] sm:text-[30px] font-bold text-ink leading-[1.45] tracking-[0.01em] mb-4">
-            {area.name}に拠点があるファクタリング会社{n}社
+            {isTokyo ? `東京のファクタリング会社${n}社を比較` : `${area.name}に拠点があるファクタリング会社${n}社`}
           </h1>
           <p className="text-gray-700 leading-relaxed mb-3">
-            当サイトに掲載している{TOTAL}社のうち、{area.scope}に本社または支社・支店・営業所などがあると公式サイトで確認できたのは
+            {isTokyo ? `${AREA_CHECKED_AT}時点で当サイトに掲載していた${TOKYO_BASE}社のうち、` : `当サイトに掲載している${TOTAL}社のうち、`}
+            {area.scope}に本社または支社・支店・営業所などがあると公式サイトで確認できたのは
             <strong>{n}社</strong>です。内訳は、本社（会社概要の所在地を含む）が{area.scope}にある会社が{s.head.length}社、
             支社・支店・営業所などだけがある会社が{s.branch.length}社です。拠点の数は合わせて{s.officeCount}か所です。
           </p>
@@ -196,6 +245,43 @@ export default async function AreaPage({ params }: { params: Promise<{ area: str
       </section>
 
       <main className="max-w-5xl mx-auto px-4 sm:px-6 py-10">
+        {isTokyo && (
+          <section className="mb-10">
+            <h2 className="section-title section-title-sm mb-3">東京のファクタリング会社{n}社の手数料・最短入金の比較表</h2>
+            <p className="text-sm text-gray-700 leading-relaxed mb-4">
+              {n}社のうち、オンラインで契約まで進められると公式サイトで確認できたのは{onlineOk}社です。来店せずに契約できる会社なら、事務所の場所より、手数料を引いた受取額と入金日で比べるほうが実際の条件に合います。
+              数字は各社の公式表示の要約です。条件の補足と確認日は<Link href="/fees/" className="text-blue-700 underline">手数料の比較表</Link>と各社のページに載せています。
+            </p>
+            <div className="overflow-x-auto rounded-lg border border-gray-200">
+              <table className="w-full min-w-[720px] text-sm">
+                <thead className="bg-gray-50">
+                  <tr>
+                    {["会社", "東京都内の拠点", "2社間の手数料", "最短入金", "オンライン契約"].map((h) => (
+                      <th key={h} scope="col" className="px-3 py-2.5 text-left font-bold text-gray-700">{h}</th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {compare.map(({ r, fee, wards }) => (
+                    <tr key={r.slug} className="border-t border-gray-200 align-top">
+                      <th scope="row" className="px-3 py-2.5 text-left font-semibold">
+                        <Link href={`/companies/${r.slug}/`} className="text-blue-700 hover:underline">{r.company.name}</Link>
+                      </th>
+                      <td className="px-3 py-2.5 text-gray-800">{wards}</td>
+                      <td className="px-3 py-2.5 text-gray-800">{short(fee.fee2)}{fee.fee2.includes("料金目安") && "（料金目安）"}</td>
+                      <td className="px-3 py-2.5 text-gray-800">{short(fee.speed)}</td>
+                      <td className="px-3 py-2.5 text-gray-800">{short(fee.online)}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="text-xs text-gray-600 mt-3 leading-relaxed">
+              ※並び順は下の住所の一覧と同じで、順位ではありません。「〜」だけの表示は下限で、実際の率は審査で決まります。2026年12月に掲載を始めた会社は、この表と集計に含めていません。
+            </p>
+          </section>
+        )}
+
         <section className="mb-10 bg-white rounded-lg border border-gray-200 p-5">
           <h2 className="text-lg font-bold text-gray-900 mb-3">掲載の基準と並び順</h2>
           <ul className="list-disc pl-5 space-y-2 text-sm text-gray-700 leading-relaxed">
@@ -263,6 +349,20 @@ export default async function AreaPage({ params }: { params: Promise<{ area: str
             もあわせてご覧ください。
           </p>
         </section>
+
+        {isTokyo && (
+          <section className="mb-10">
+            <h2 className="section-title section-title-sm mb-4">東京のファクタリング会社についてよくある質問</h2>
+            <dl className="space-y-4">
+              {TOKYO_FAQS.map((f) => (
+                <div key={f.q} className="bg-white rounded-lg border border-gray-200 p-5">
+                  <dt className="font-bold text-gray-900 mb-2">{f.q}</dt>
+                  <dd className="text-sm text-gray-700 leading-relaxed">{f.a}</dd>
+                </div>
+              ))}
+            </dl>
+          </section>
+        )}
 
         <section className="mb-4">
           <h2 className="text-lg font-bold text-gray-900 mb-3">ほかの地域</h2>

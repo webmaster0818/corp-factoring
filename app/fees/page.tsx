@@ -174,7 +174,7 @@ export default async function FeesPage() {
               <div className="rounded-lg border border-gray-200 bg-gray-50 p-4 text-sm text-gray-700 mb-6">
                 <ul className="space-y-1.5 list-disc pl-5">
                   <li><strong>並びの基準：</strong>各社の公式サイトに表示された2社間ファクタリングの手数料の下限の率が低い順です。同じ率の会社は当サイトの掲載順で、順位やおすすめではありません。</li>
-                  <li><strong>母数：</strong>2026年11月10日時点の当サイト掲載59社。そのうち2社間手数料の下限の率を公表している31社（一律の率の会社を除く）の中で、下限が2%未満だった{LOW_FEE2.length}社です。</li>
+                  <li><strong>母数：</strong>2026年11月10日時点の当サイト掲載59社。そのうち2社間手数料の下限の率を公表している32社（一律の率の会社を除く）の中で、下限が2%未満だった{LOW_FEE2.length}社です。</li>
                   <li><strong>含めていない会社：</strong>一律の率の会社（ペイトナー・ラボル・バイオン・Chatwork 先払い。いずれも一律10%）、公式内でページによって下限の表示が異なる会社（例：建設Payはサイトに1%〜、運営会社の自社サイトに2%〜）、率を公表していない会社、2社間の手数料の記載がない会社。</li>
                   <li><strong>確認日：</strong>{LOW_FEE2_CHECKED}に{LOW_FEE2.length}社の公式サイトで下限の表示を確認しました。2社間・3社間の欄は当サイトの記録（下の一覧と同じ）です。</li>
                   <li>区分の方法は「<Link href="/articles/article-factoring-koushiki-data/" className="text-blue-600 underline">ファクタリング会社59社の公式表示の集計</Link>」の表1（2社間手数料の下限の分布）と同じです。</li>
@@ -285,7 +285,7 @@ export default async function FeesPage() {
                     <p className="text-sm text-gray-700 mb-2">売掛先に知らせずに、利用者とファクタリング会社の2社で契約する方式です。</p>
                     <ul className="space-y-1.5 text-sm text-gray-700 list-disc pl-5">
                       <li>掲載59社のうち、2社間に対応すると公式に記載している会社は50社</li>
-                      <li>2社間手数料の下限の率を公表している31社のうち、12社が2%未満、7社が5%以上</li>
+                      <li>2社間手数料の下限の率を公表している32社のうち、12社が2%未満、7社が5%以上</li>
                     </ul>
                   </div>
                   <div className="bg-green-50 p-5 rounded-md border border-green-100">
