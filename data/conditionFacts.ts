@@ -596,7 +596,7 @@ export const conditionFacts: { [slug: string]: Partial<Record<ConditionFactKey, 
   },
   // ▼ 2026年11月10日 新規掲載6社（各社公式サイトで確認。記載のない項目は「公式に記載なし」）
   "three-s": {
-    donichi: {"value": "公式に記載なし", "source": "https://3s-threes.com/flow/", "checkedAt": "2026年12月5日", "note": "営業時間・受付時間・土日祝の記載なし。申込は24時間可能と記載"},
+    donichi: {"value": "公式に記載なし", "source": "https://3s-threes.com/flow/", "checkedAt": "2026年12月5日", "note": "営業日・土日祝の記載なし。受付時間は公式LPに9:30〜19:00（曜日の記載なし・2026年12月15日確認）。申込は24時間可能と記載"},
     nisha: {"value": "可", "source": "https://3s-threes.com/qa/", "checkedAt": "2026年12月5日", "quote": "３社間契約では通知・承諾が必要となりますが、２社間契約の場合ですと通知・承諾を留保という形ですので必要ありません。"},
     sansha: {"value": "可", "source": "https://3s-threes.com/qa/", "checkedAt": "2026年12月5日", "quote": "３社間契約では通知・承諾が必要となりますが、２社間契約の場合ですと通知・承諾を留保という形ですので必要ありません。", "note": "3社間の率は記載なし"},
     kessansho: {"value": "一覧に記載なし", "source": "https://3s-threes.com/flow/", "checkedAt": "2026年12月5日", "quote": "必要書類は【通帳３か月分】【買取対象請求書】の2点のみ"},

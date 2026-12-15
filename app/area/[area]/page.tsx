@@ -12,8 +12,9 @@ import { DEFAULT_OG_IMAGES } from "@/lib/og";
 const SITE = "https://corp-factoring.com";
 const TOTAL = factoringCompanies.length;
 const collator = new Intl.Collator("ja");
-// 東京の集計の母数：所在地を確認した2026年11月12日時点の掲載社数（その後に掲載した会社は含めない）
-const TOKYO_BASE = 59;
+// 全地域の集計の母数：所在地を確認した2026年11月12日時点の掲載59社（その後に掲載した会社は含めない）
+const ADDED_AFTER_SURVEY = ["nihon-shikin-shien", "sankyo-service", "fiks", "kyoei-support", "sokumo"];
+const SURVEYED = factoringCompanies.filter((c) => !ADDED_AFTER_SURVEY.includes(c.slug)).length;
 
 // 一覧表用：公式表示から（ ）の補足を除いた短い表記。補足と確認日は /fees/ と会社ページにある
 const short = (text: string) => {
@@ -88,7 +89,7 @@ function descriptionOf(area: AreaDef) {
   const top = s.wards.slice(0, 2).map(([w, n]) => `${w}${n}か所`).join("・");
   if (area.slug === "tokyo")
     return `東京都に本社・支店があるファクタリング会社${s.rows.length}社を、2社間の手数料・最短入金・オンライン契約の可否で比較できます。拠点は${top}が多く、住所は各社の公式サイトで確認しました（${AREA_CHECKED_AT}）。来店なしで契約できる会社も表で分かります。`;
-  return `当サイト掲載${TOTAL}社のうち、${area.scope}に本社・支社・支店・営業所などがあると公式サイトで確認できた${s.rows.length}社（本社・所在地${s.head.length}社、支社・営業所など${s.branch.length}社）を、公式表記の住所と出典を掲載。${names}など。拠点は${top}が多い（${AREA_CHECKED_AT}確認）。`;
+  return `調査した${SURVEYED}社のうち、${area.scope}に本社・支社・支店・営業所などがあると公式サイトで確認できた${s.rows.length}社（本社・所在地${s.head.length}社、支社・営業所など${s.branch.length}社）を、公式表記の住所と出典を掲載。${names}など。拠点は${top}が多い（${AREA_CHECKED_AT}確認）。`;
 }
 
 export async function generateStaticParams() {
@@ -156,7 +157,7 @@ export default async function AreaPage({ params }: { params: Promise<{ area: str
 
   const s = summary(area);
   const n = s.rows.length;
-  const online = getConditionRows("article-online-factoring")?.rows.length ?? 0;
+  const online = getConditionRows("article-online-factoring")?.rows.filter((r) => !ADDED_AFTER_SURVEY.includes(r.slug)).length ?? 0;
   const others = AREA_SLUGS.filter((a) => a !== area.slug).map((a) => AREAS[a]);
   const url = `${SITE}/area/${area.slug}/`;
   const isTokyo = area.slug === "tokyo";
@@ -224,7 +225,7 @@ export default async function AreaPage({ params }: { params: Promise<{ area: str
             {isTokyo ? `東京のファクタリング会社${n}社を比較` : `${area.name}に拠点があるファクタリング会社${n}社`}
           </h1>
           <p className="text-gray-700 leading-relaxed mb-3">
-            {isTokyo ? `${AREA_CHECKED_AT}時点で当サイトに掲載していた${TOKYO_BASE}社のうち、` : `当サイトに掲載している${TOTAL}社のうち、`}
+            {`${AREA_CHECKED_AT}時点で当サイトに掲載していた${SURVEYED}社のうち、`}
             {area.scope}に本社または支社・支店・営業所などがあると公式サイトで確認できたのは
             <strong>{n}社</strong>です。内訳は、本社（会社概要の所在地を含む）が{area.scope}にある会社が{s.head.length}社、
             支社・支店・営業所などだけがある会社が{s.branch.length}社です。拠点の数は合わせて{s.officeCount}か所です。
@@ -342,7 +343,7 @@ export default async function AreaPage({ params }: { params: Promise<{ area: str
         <section className="mb-10 bg-blue-50 rounded-lg border border-blue-100 p-5">
           <h2 className="text-lg font-bold text-gray-900 mb-2">近くに拠点がない場合</h2>
           <p className="text-sm text-gray-700 leading-relaxed">
-            来店や面談をせずにオンラインで契約まで進められると公式サイトで確認できた会社は、当サイト掲載{TOTAL}社のうち{online}社です。
+            来店や面談をせずにオンラインで契約まで進められると公式サイトで確認できた会社は、調査した{SURVEYED}社のうち{online}社です。
             <Link href="/articles/article-online-factoring/" className="text-blue-700 underline font-semibold ml-1">
               オンラインで完結できるファクタリング会社の一覧
             </Link>
