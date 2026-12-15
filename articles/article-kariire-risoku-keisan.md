@@ -97,3 +97,4 @@ A: 利息制限法3条により、礼金・手数料・調査料など元本以�
 - [運転資金の計算方法](/articles/article-unten-shikin-keisan/)
 - [信用保証協会とは](/articles/article-shinyou-hoshou-kyoukai/)
 - [当座貸越とは](/articles/article-touza-kashikoshi/)
+- [会社の借入を銀行で借り換えるには](/articles/article-ginkou-karikae/)

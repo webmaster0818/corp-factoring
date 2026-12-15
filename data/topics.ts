@@ -179,6 +179,11 @@ export const topics: Topic[] = [
           "article-kariire-risoku-keisan",
           "article-proper-yushi",
           "article-touza-kashikoshi",
+          "article-unten-shikin-yushi",
+          "article-ginkou-yushi-shinsa",
+          "article-ginkou-kakuzuke",
+          "article-kariire-gendogaku",
+          "article-ginkou-karikae",
         ],
       },
       {

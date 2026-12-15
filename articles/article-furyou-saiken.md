@@ -103,3 +103,4 @@ A: 2026年3月期の全国銀行の金融再生法開示債権は8.4兆円で、
 - [貸倒引当金とは](/articles/article-kashidaore-hikiatekin/)
 - [債権回収業者（サービサー）とは](/articles/article-saiken-kaishu-gyousha/)
 - [与信審査とは](/articles/article-yoshin-shinsa/)
+- [銀行の格付けとは｜債務者区分の定義](/articles/article-ginkou-kakuzuke/)

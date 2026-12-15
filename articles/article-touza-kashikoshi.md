@@ -127,3 +127,4 @@ A: 決算日に借りている残高は、一般に短期借入金として負�
 - [プロパー融資とは](/articles/article-proper-yushi/)
 - [信用保証協会とは](/articles/article-shinyou-hoshou-kyoukai/)
 - [借入の利息の計算方法](/articles/article-kariire-risoku-keisan/)
+- [会社の借入限度額はいくらか｜月商倍率の実データ](/articles/article-kariire-gendogaku/)

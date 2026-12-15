@@ -128,3 +128,4 @@ A: 全国信用保証協会連合会によると、中小企業・小規模事�
 - [ファクタリングと銀行融資の違い](/articles/article-factoring-vs-ginkou/)
 - [当座貸越とは](/articles/article-touza-kashikoshi/)
 - [創業融資と開業資金](/articles/article-sogyo-yushi/)
+- [銀行融資の審査で見られる点と必要書類](/articles/article-ginkou-yushi-shinsa/)
