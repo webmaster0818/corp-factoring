@@ -515,6 +515,7 @@
 
 ## 関連記事
 
+- [SoKuMo（ソクモ）の口コミ・評判と手数料](/companies/sokumo/)
 以下の記事もあわせてご覧ください。
 
 - [ファクタリング土日対応おすすめ5選](/articles/article-factoring-donichi/)

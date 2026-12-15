@@ -213,6 +213,7 @@ A: インボイスPayは設立1年未満などの信用判断が非常に厳し�
 
 ## 関連記事
 
+- [FIKS（法人専用）の口コミ・評判と手数料](/companies/fiks/)
 - [ファクタリングの審査基準](/articles/article-factoring-shinsa/)
 - [法人向けファクタリング](/)
 - [決算書不要のファクタリング](/articles/article-factoring-kessansho-fuyou/)

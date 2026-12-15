@@ -11,6 +11,21 @@ export interface SubPageIntro {
 }
 
 export const SUBPAGE_INTRO: { [key: string]: SubPageIntro } = {
+  // GSC：「建設pay 口コミ」13表示・8.8位（2026-12-15）
+  "kensetsu-pay/shinsa": {
+    "text": "建設Payの口コミは、確認した範囲では0件です。比較サイト「FundBridge」は掲載ページがあるものの口コミ0件で、口コミサイト「ファクコミ」は東京都のファクタリング会社一覧に掲載がありません（2026年12月15日確認）。運営会社・手数料・公式内で表記が異なる点は、建設Payの会社ページにまとめています。",
+    "sources": [
+      {
+        "label": "FundBridge 建設Pay",
+        "url": "https://fundbridge.jp/factoring/kensetsu-pay/"
+      },
+      {
+        "label": "ファクコミ 東京都の会社一覧",
+        "url": "https://fackomi.com/search/tokyo/"
+      }
+    ],
+    "linkLabel": "建設Payの評判・運営会社・手数料（会社ページ）"
+  },
   // GSC：「えんナビ」21.7位・「えんナビ ファクタリング」24.3位
   "ennavi/tesuryo": {
     text: "えんナビは、株式会社インターテック（代表取締役 伊藤公治、東京都中央区日本橋本町4-3-4 東海日本橋ビル3階）が運営するファクタリングサービスです。公式サイトは ennavi-factoring.net と ennavi.tokyo の2つがあります（2026年11月8日に公式の会社概要で確認）。口コミの掲載先と件数は、えんナビの会社ページにまとめています。",

@@ -7,9 +7,10 @@ interface ReviewSectionProps {
   realRating?: RealRating;
   pros: string[];
   cons: string[];
+  officialOnly?: boolean; // 口コミの傾向を別の節で出す会社：公式の記載だけの一覧に「評判」の見出しを付けない
 }
 
-export function ReviewSection({ companyName, realRating, pros, cons }: ReviewSectionProps) {
+export function ReviewSection({ companyName, realRating, pros, cons, officialOnly }: ReviewSectionProps) {
   return (
     <section id="reviews" className="mb-12 scroll-mt-4">
       <Card className="border border-line">
@@ -49,7 +50,7 @@ export function ReviewSection({ companyName, realRating, pros, cons }: ReviewSec
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <div>
-              <h3 className="font-bold text-green-700 mb-3">良い評判の傾向</h3>
+              <h3 className="font-bold text-green-700 mb-3">{officialOnly ? "公式の記載から見た良い点" : "良い評判の傾向"}</h3>
               <ul className="space-y-2">
                 {pros.map((p, i) => (
                   <li key={i} className="text-sm text-gray-700 flex gap-2">

@@ -86,6 +86,7 @@ FundBridge のページには「本記事には、アフィリエイトプログ
 - [インボイスファクターの口コミ・評判](/companies/invoice-factor/)
 - [セーフトラストの口コミ・評判](/companies/safe-trust/)
 - [日本中小企業金融サポート機構（ファクトル／FACTOR⁺U）の口コミ・評判](/companies/support-kinyu/)
+- 2026年12月に掲載した会社：[三共サービス](/companies/sankyo-service/)・[日本資金支援センター](/companies/nihon-shikin-shien/)・[FIKS](/companies/fiks/)・[共栄サポート](/companies/kyoei-support/)・[SoKuMo（ソクモ）](/companies/sokumo/)
 
 ---
 

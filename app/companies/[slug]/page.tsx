@@ -58,6 +58,9 @@ export async function generateStaticParams() {
   }));
 }
 
+// 口コミの件数・傾向を companyLead の節で出している会社（下の一覧は公式の記載だけなので「良い評判の傾向」と書かない）
+const REVIEWS_IN_LEAD = ["nihon-shikin-shien", "sankyo-service", "fiks", "kyoei-support", "sokumo", "jbl", "three-s", "levanta", "rfd", "factors", "progress"];
+
 export async function generateMetadata({
   params,
 }: {
@@ -1108,6 +1111,7 @@ export default function CompanyPage({
           realRating={realRating}
           pros={company.pros}
           cons={company.cons}
+          officialOnly={REVIEWS_IN_LEAD.includes(slug)}
         />
 
         {/* 営業時間・事業拠点 */}

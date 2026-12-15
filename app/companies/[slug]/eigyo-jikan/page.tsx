@@ -6,6 +6,7 @@ import { getCompanyDetails } from "@/data/companyDetails";
 import { feeIndex, feeCheckedAt, FEE_COMPANY_COUNT } from "@/data/feeIndex";
 import { HOURS_SLUGS, HOURS_CHECKED_AT, HOURS_COMPARE_POOL, HOURS_ADDED_20261101 } from "@/data/hoursPages";
 import { SUBPAGE_SLUGS, pickFacts } from "@/data/subPages";
+import { HOURS_ANSWER } from "@/data/hoursAnswer";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { OtherHoursLinks } from "@/components/OtherHoursLinks";
@@ -37,7 +38,10 @@ const PAGE_UPDATED_OVERRIDE: { [slug: string]: [string, string] } = {
   "jigyoshikin-agent": ["2026年12月4日", "2026-12-04"],
   "be-trading": ["2026年10月29日", "2026-10-29"],
   paytner: ["2026年10月28日", "2026-10-28"],
-  "support-kinyu": ["2026年11月28日", "2026-11-28"],
+  "support-kinyu": ["2026年12月15日", "2026-12-15"],
+  "minna-factoring": ["2026年12月15日", "2026-12-15"],
+  olta: ["2026年12月15日", "2026-12-15"],
+  jtc: ["2026年12月15日", "2026-12-15"],
   no1: ["2026年10月14日", "2026-10-14"],
   "factor-plan": ["2026年11月14日", "2026-11-14"],
   try: ["2026年10月14日", "2026-10-14"],
@@ -50,7 +54,7 @@ const PAGE_UPDATED_OVERRIDE: { [slug: string]: [string, string] } = {
   "kensetsu-pay": ["2026年11月26日", "2026-11-26"],
   "bizpay": ["2026年11月26日", "2026-11-26"],
   "chatwork-sakibarai": ["2026年11月26日", "2026-11-26"],
-  "mufg-factor": ["2026年11月26日", "2026-11-26"],
+  "mufg-factor": ["2026年12月15日", "2026-12-15"],
   "ricoh-lease": ["2026年11月27日", "2026-11-27"],
   "medley": ["2026年11月27日", "2026-11-27"],
   // 2026年11月10日 新規掲載
@@ -95,6 +99,11 @@ const ANSWER_EXTRA: { [slug: string]: string } = {
   pmg: "PMG（ピーエムジー）の電話（0120-901-680）は平日・土日・祝日とも8:00〜20:00、Webフォームは24時間受付です。振込時間外に契約が完了した場合は翌営業日の振込です。",
 };
 
+// 会社別の FAQ（HOURS_ANSWER）と同じ論点のテンプレFAQは出さない
+function sameTopic(a: string, b: string): boolean {
+  return [/営業時間・受付時間は|営業時間は何時|何時まで/, /土日/].some((re) => re.test(a) && re.test(b));
+}
+
 export function generateStaticParams() {
   return SLUGS.map((slug) => ({ slug }));
 }
@@ -118,8 +127,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!company || !SLUGS.includes(slug)) return { title: "ページが見つかりません" };
   const h = getCompanyDetails(slug).operatingHours;
   const checkedAt = HOURS_CHECKED_AT[slug] ?? "";
-  const title = PHONE_SEARCH[slug]?.title ?? `${NAME_ALIAS[slug] ?? company.name}の営業時間・受付時間は？土日祝の対応も${titleLabel(checkedAt)}`;
-  const description = PHONE_SEARCH[slug]?.description ?? `${NAME_ALIAS[slug] ?? company.name}の受付時間は公式表示で「${h.weekdays}」。公式サイトで確認した営業時間、土日祝の扱い、営業時間外の申込の扱い、他社との受付時間の比較を掲載しています。掲載情報には確認日を記載しています。`;
+  const title = HOURS_ANSWER[slug]?.title ?? PHONE_SEARCH[slug]?.title ?? `${NAME_ALIAS[slug] ?? company.name}の営業時間・受付時間は？土日祝の対応も${titleLabel(checkedAt)}`;
+  const description = HOURS_ANSWER[slug]?.description ?? PHONE_SEARCH[slug]?.description ?? `${NAME_ALIAS[slug] ?? company.name}の受付時間は公式表示で「${h.weekdays}」。公式サイトで確認した営業時間、土日祝の扱い、営業時間外の申込の扱い、他社との受付時間の比較を掲載しています。掲載情報には確認日を記載しています。`;
   return {
     title,
     description,
@@ -179,8 +188,10 @@ export default async function CompanyHoursPage({ params }: { params: Promise<{ s
   const baseAnswer = `${PHONE_SEARCH[slug]?.prefix ?? ""}${company.name}の受付時間は公式表示で「${h.weekdays}」です。${weekendSentence}${ANSWER_EXTRA[slug] ?? ""}`;
   const showPhone = Boolean(phone && !baseAnswer.includes(phone));
   // 確認日が営業時間と同じなら文末の確認日にまとめ、違う場合は電話番号の文に自分の確認日を付けて後ろに置く
-  const answer =
-    showPhone && phoneDate === checkedAt
+  const hoursAnswer = HOURS_ANSWER[slug];
+  const answer = hoursAnswer
+    ? hoursAnswer.answer
+    : showPhone && phoneDate === checkedAt
       ? `${baseAnswer}電話番号は公式表示で ${phone} です。（公式サイト・${checkedAt}確認）`
       : `${baseAnswer}（公式サイト・${checkedAt}確認）${showPhone ? `電話番号は公式表示で ${phone} です（${phoneDate}確認）。` : ""}`;
 
@@ -204,6 +215,7 @@ export default async function CompanyHoursPage({ params }: { params: Promise<{ s
     : `即日入金の可否・締切時刻は公式サイトでは確認できませんでした（${checkedAt}時点）。公式サイトで直接ご確認ください。`;
 
   const faqs = [
+    ...(hoursAnswer ? hoursAnswer.faqs : []),
     ...(PHONE_SEARCH[slug] ? [PHONE_SEARCH[slug].faq] : []),
     { question: `${company.name}の営業時間・受付時間は？`, answer },
     {
@@ -216,7 +228,7 @@ export default async function CompanyHoursPage({ params }: { params: Promise<{ s
     },
     { question: `${company.name}に営業時間外に申し込んだ場合、どのように扱われますか？`, answer: offHoursAnswer },
     { question: `${company.name}で即日入金を受けるにはいつ申し込めばよいですか？`, answer: sokujitsuAnswer },
-  ];
+  ].filter((f, i) => !hoursAnswer || i < hoursAnswer.faqs.length || !hoursAnswer.faqs.some((a) => sameTopic(a.question, f.question)));
 
   const compareRows = HOURS_COMPARE_POOL.filter((s) => s !== slug)
     .slice(0, 5)
@@ -247,7 +259,7 @@ export default async function CompanyHoursPage({ params }: { params: Promise<{ s
   const [pageUpdated, pageUpdatedIso] =
     PAGE_UPDATED_OVERRIDE[slug] ??
     (HOURS_ADDED_20261101.includes(slug) ? ["2026年11月1日", "2026-11-01"] : [PAGE_UPDATED, PAGE_UPDATED_ISO]);
-  const pageTitle = PHONE_SEARCH[slug]?.title ?? `${displayName}の営業時間・受付時間は？土日祝の対応も${titleLabel(checkedAt)}`;
+  const pageTitle = HOURS_ANSWER[slug]?.title ?? PHONE_SEARCH[slug]?.title ?? `${displayName}の営業時間・受付時間は？土日祝の対応も${titleLabel(checkedAt)}`;
 
   const articleLd = {
     "@context": "https://schema.org",
@@ -297,7 +309,7 @@ export default async function CompanyHoursPage({ params }: { params: Promise<{ s
           <Link href={`/companies/${slug}/`} className="hover:underline">{company.name}</Link> ＞ 営業時間・受付時間
         </nav>
           <h1 className="text-[24px] sm:text-[30px] font-bold text-ink leading-[1.45] tracking-[0.01em]">
-          {displayName}の営業時間・受付時間（土日祝の対応）
+          {hoursAnswer?.h1 ?? <>{displayName}の営業時間・受付時間（土日祝の対応）</>}
         </h1>
           <p className="mt-3 text-xs text-gray-500 num">
           最終確認日：{pageUpdated}（営業時間の公式サイト確認日：{checkedAt}）
@@ -312,6 +324,37 @@ export default async function CompanyHoursPage({ params }: { params: Promise<{ s
           <p className="mt-1 text-sm leading-relaxed text-gray-800">{answer}</p>
         </div>
         <SubPageIntroBox slug={slug} kind="eigyo-jikan" />
+
+        {hoursAnswer && (
+          <section className="mt-8">
+            <h2 className="section-title section-title-sm">{hoursAnswer.tableHeading}</h2>
+            <div className="mt-3 overflow-x-auto rounded-lg border border-gray-200">
+              <table className="w-full min-w-[480px] text-sm">
+                <thead>
+                  <tr className="border-b-2 border-gray-200 bg-gray-50">
+                    {hoursAnswer.head.map((c) => (
+                      <th key={c} className="px-3 py-2.5 text-left font-bold text-gray-700">{c}</th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {hoursAnswer.rows.map((row) => (
+                    <tr key={row[0]} className="border-b border-gray-100 last:border-0 align-top">
+                      {row.map((c, i) =>
+                        i === 0 ? (
+                          <th key={i} scope="row" className="px-3 py-2.5 text-left font-medium text-gray-900">{c}</th>
+                        ) : (
+                          <td key={i} className="px-3 py-2.5 text-gray-800">{c}</td>
+                        )
+                      )}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="mt-2 text-xs leading-relaxed text-gray-500">※{hoursAnswer.tableNote}</p>
+          </section>
+        )}
 
         {/* 営業時間・定休日の詳細 */}
         <section className="mt-8">
