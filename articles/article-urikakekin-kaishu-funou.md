@@ -155,3 +155,4 @@ A: 回収困難となった売掛金債権等の額と、納付済み掛金総�
 - [貸倒引当金とは｜法人税で繰り入れできる法人と法定繰入率](/articles/article-kashidaore-hikiatekin/)
 - [特別清算とは｜破産との違いと取引先が特別清算に入ったときの売掛金](/articles/article-tokubetsu-seisan/)
 - [債権回収業者（サービサー）とは](/articles/article-saiken-kaishu-gyousha/)
+- [不良債権とは｜3つの区分の定義と全国銀行の残高](/articles/article-furyou-saiken/)

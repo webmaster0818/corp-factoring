@@ -175,3 +175,4 @@ A: 金額のみを比較すると高いものの、審査のスピード・審�
 ## 関連記事
 
 - [信用保証協会とは｜保証付き融資の仕組み・利用条件・保証限度額](/articles/article-shinyou-hoshou-kyoukai/)
+- [プロパー融資とは｜保証付き融資との違い](/articles/article-proper-yushi/)

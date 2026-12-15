@@ -227,3 +227,4 @@ A. ビートレーディングは注文書ファクタリングに対応して�
 - [ファクタリングのメリット・デメリット解説](/articles/article-factoring-merit-demerit/)
 - [ファクタリング会社おすすめ比較15選](/)
 - [ファクタリングは違法か・違法業者の見分け方](/articles/article-factoring-ihou/)
+- [赤字経営とは｜赤字法人の割合と税金の扱い](/articles/article-akaji-keiei/)

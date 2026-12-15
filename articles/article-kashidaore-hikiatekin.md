@@ -145,3 +145,4 @@ A: 個人事業主は所得税法の規定によります。この記事は法�
 - [受取手形とは｜仕訳・割引や裏書の処理](/articles/article-uketori-tegata/)
 - [ファクタリングの勘定科目・仕訳方法](/articles/article-factoring-kanjokamoku/)
 - [特別清算とは｜破産との違い](/articles/article-tokubetsu-seisan/)
+- [不良債権とは](/articles/article-furyou-saiken/)

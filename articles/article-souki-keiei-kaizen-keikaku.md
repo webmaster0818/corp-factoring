@@ -120,3 +120,4 @@ A: 本社・事業所などがある都道府県の中小企業活性化協議�
 - [運転資金の計算方法](/articles/article-unten-shikin-keisan/)
 - [信用保証協会とは](/articles/article-shinyou-hoshou-kyoukai/)
 - [支払いが間に合わない時の初動](/articles/article-shiharai-maniawanai/)
+- [赤字経営とは](/articles/article-akaji-keiei/)
