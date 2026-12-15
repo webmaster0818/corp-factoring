@@ -174,7 +174,7 @@
 - メール・チャットのやり取り
 - 過去の入金履歴（通帳）
 
-![公式に挙げている必要書類の数の横棒グラフ（母数59社）。2点13社、3点20社、4点9社、5点以上9社、公式に一覧の記載なし8社](/images/articles/charts/hitsuyou-shorui.svg)
+![公式に挙げている必要書類の数の横棒グラフ（母数59社）。2点12社、3点20社、4点10社、5点以上9社、公式に一覧の記載なし8社](/images/articles/charts/hitsuyou-shorui.svg)
 
 図：公式に挙げている必要書類の数（当サイト掲載59社）。出典：[公式表示の集計](/articles/article-factoring-koushiki-data/)
 
