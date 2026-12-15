@@ -318,6 +318,7 @@ export const factoringCompanies: FactoringCompany[] = [
     },
     requiredDocuments: ["買取を希望する請求書", "本人確認書類（顔写真付き）", "直近6か月分以上の入出金明細（必須ではない）", "決算書・確定申告書（必須ではない）"], // paytoday.jp/faq「申込に必要な書類は何ですか？」（2026年10月30日確認）
     url: "https://paytoday.jp/",
+    a8Html: "<a href=\"https://h.accesstrade.net/sp/cc?rk=0100pyyo00p2bq\" rel=\"nofollow\" referrerpolicy=\"no-referrer-when-downgrade\">PAYTODAY公式サイト<img src=\"https://h.accesstrade.net/sp/rr?rk=0100pyyo00p2bq\" width=\"1\" height=\"1\" border=\"0\" alt=\"\"></a> <span style=\"display:block;margin-top:4px;font-size:11px;color:#6b7280;text-align:center\">PR</span>", // アクセストレード 1138549（発行されたまま・<a> の中身だけ「テキストリンク」→「PAYTODAY公式サイト」）
     category: ["手数料安い", "即日"]
   },
   {
