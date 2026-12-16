@@ -49,7 +49,7 @@ const PAGE_UPDATED_OVERRIDE: { [slug: string]: [string, string] } = {
   escom: ["2026年11月3日", "2026-11-03"],
   wit: ["2026年11月24日", "2026-11-24"],
   kensetsukun: ["2026年11月25日", "2026-11-25"],
-  factors: ["2026年11月25日", "2026-11-25"],
+  factors: ["2026年12月16日", "2026-12-16"],
   // 2026年11月6日 新規掲載6社
   "kensetsu-pay": ["2026年11月26日", "2026-11-26"],
   "bizpay": ["2026年11月26日", "2026-11-26"],
@@ -159,7 +159,9 @@ export default async function CompanyHoursPage({ params }: { params: Promise<{ s
   const hasMaintenance = /メンテナンス/.test(h.weekdays);
   const is24h = /24時間|365日|常時/.test(h.weekdays) && !hasMaintenance;
   const weekendExplicit = Boolean(h.saturday || h.sunday || h.holidays);
-  const cutoffDocumented = /\d{1,2}[:：]\d{2}まで|時までに|締切/.test(`${h.weekdays}${h.note ?? ""}`);
+  // 年末年始の臨時の締め切りは、通常の即日入金の締め切りとして数えない（2026-12-16）
+  const regularNote = (h.note ?? "").replace(/2026〜2027年の年末年始は[^。]*。|年内に利用する場合は[^。]*。/g, "");
+  const cutoffDocumented = /\d{1,2}[:：]\d{2}まで|時までに|締切/.test(`${h.weekdays}${regularNote}`);
   const offHoursDocumented = /翌営業日|24時間|365日|常時受付/.test(`${h.weekdays}${h.note ?? ""}`);
 
   const rows: { k: string; v: string }[] = [

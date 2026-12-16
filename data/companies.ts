@@ -1788,7 +1788,7 @@ export const factoringCompanies: FactoringCompany[] = [
       capital: "公式サイトでは確認できず",
       address: "東京都豊島区池袋2-50-9 第三共立ビル3F"
     },
-    requiredDocuments: ["公式サイトに必要書類の一覧の記載なし（factors.tokyo・2026年11月25日確認）"],
+    requiredDocuments: ["公式サイトに必要書類の一覧の記載なし（factors.tokyo・2026年12月16日確認）"],
     url: "https://factors.tokyo/",
     category: ["即日", "個人事業主"]
   },
