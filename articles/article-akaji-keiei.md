@@ -139,3 +139,4 @@ A: 国税庁の令和6年度分の調査で、欠損法人の割合は60.3%で�
 - [資金ショート対策と資金繰り表](/articles/article-shikin-short-taisaku/)
 - [私的整理とは](/articles/article-shiteki-seiri/)
 - [経常利益がマイナスのときの原因の見分け方](/articles/article-keijo-rieki-minus/)
+- [債務超過の会社が相談できる融資](/articles/article-saimu-chouka-yushi/)

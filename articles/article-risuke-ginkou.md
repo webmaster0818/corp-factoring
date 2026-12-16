@@ -153,3 +153,4 @@ A: 断られた理由と、条件を変えれば検討できるかを確認し�
 - [会社の借入を銀行で借り換えるには](/articles/article-ginkou-karikae/)
 - [支払いが間に合わない時の初動](/articles/article-shiharai-maniawanai/)
 - [早期経営改善計画策定支援とは](/articles/article-souki-keiei-kaizen-keikaku/)
+- [債務超過の会社が相談できる融資](/articles/article-saimu-chouka-yushi/)

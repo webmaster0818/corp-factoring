@@ -149,3 +149,4 @@ A: 取引のある金融機関、日本政策金融公庫、商工会・商工�
 - [資金ショート対策と資金繰り表](/articles/article-shikin-short-taisaku/)
 - [ファクタリングで資金繰りを改善する方法](/articles/article-factoring-shikinguri/)
 - [借入依存度とは](/articles/article-kariire-izondo/)
+- [納税資金の準備方法](/articles/article-nouzei-shikin/)

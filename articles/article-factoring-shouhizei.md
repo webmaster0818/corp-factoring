@@ -161,3 +161,4 @@ A: 同じです。3社間でも利用者がファクタリング会社に売掛�
 - [ファクタリングと法人税の関係](/articles/article-factoring-houjinzei/)
 - [ファクタリングの契約書に印紙税はかかる？](/articles/article-factoring-inshizei/)
 - [個人事業主のファクタリングと確定申告](/articles/article-factoring-kojin-kakutei/)
+- [納税資金の準備方法](/articles/article-nouzei-shikin/)

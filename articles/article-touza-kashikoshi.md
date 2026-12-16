@@ -129,3 +129,4 @@ A: 決算日に借りている残高は、一般に短期借入金として負�
 - [借入の利息の計算方法](/articles/article-kariire-risoku-keisan/)
 - [会社の借入限度額はいくらか｜月商倍率の実データ](/articles/article-kariire-gendogaku/)
 - [短期借入金と長期借入金の違い](/articles/article-tanki-choki-kariirekin/)
+- [賞与資金はいくら必要か](/articles/article-shouyo-shikin/)

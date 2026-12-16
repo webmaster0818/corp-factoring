@@ -157,3 +157,4 @@ A: 抵当権が付いていても所有者は売却できますが、買主は�
 - [プロパー融資とは](/articles/article-proper-yushi/)
 - [ファクタリングとABLの違い](/articles/article-factoring-vs-abl/)
 - [ノンバンクとは](/articles/article-nonbank-toha/)
+- [設備投資の資金調達](/articles/article-setsubi-toushi-shikin/)

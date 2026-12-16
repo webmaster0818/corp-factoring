@@ -132,3 +132,4 @@ A: 商工会議所、商工会などの経営指導を受け、推薦を受け�
 - [銀行融資の審査で見られる点と必要書類](/articles/article-ginkou-yushi-shinsa/)
 - [当座貸越とは](/articles/article-touza-kashikoshi/)
 - [信用保証協会とは](/articles/article-shinyou-hoshou-kyoukai/)
+- [賞与資金はいくら必要か](/articles/article-shouyo-shikin/)

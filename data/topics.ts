@@ -189,6 +189,9 @@ export const topics: Topic[] = [
           "article-nonbank-toha",
           "article-tanki-choki-kariirekin",
           "article-risuke-ginkou",
+          "article-saimu-chouka-yushi",
+          "article-setsubi-toushi-shikin",
+          "article-shouyo-shikin",
         ],
       },
       {
@@ -363,6 +366,7 @@ export const topics: Topic[] = [
           "article-factoring-kanjokamoku",
           "article-factoring-kessansho",
           "article-keijo-rieki-minus",
+          "article-nouzei-shikin",
           "article-factoring-houjinzei",
           "article-factoring-shouhizei",
           "article-factoring-inshizei",

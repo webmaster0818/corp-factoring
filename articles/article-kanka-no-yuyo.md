@@ -160,3 +160,4 @@ A: 納期限から6か月以内で、ほかの国税の滞納がないなどの�
 - [税金滞納でもファクタリングは利用できるか](/articles/article-factoring-zeikin/)
 - [支払いが間に合わない時の初動](/articles/article-shiharai-maniawanai/)
 - [ファクタリングの消費税の扱い](/articles/article-factoring-shouhizei/)
+- [納税資金の準備方法](/articles/article-nouzei-shikin/)

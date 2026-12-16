@@ -156,3 +156,4 @@ A: 格付けの制度は銀行ごとに定めるため、同じ会社でも異�
 - [早期経営改善計画策定支援とは](/articles/article-souki-keiei-kaizen-keikaku/)
 - [借入依存度とは](/articles/article-kariire-izondo/)
 - [銀行へのリスケの相談](/articles/article-risuke-ginkou/)
+- [債務超過の会社が相談できる融資](/articles/article-saimu-chouka-yushi/)
