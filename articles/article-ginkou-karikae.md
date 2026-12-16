@@ -131,3 +131,4 @@ A: 新しい審査が必要です。近いうちに設備投資や増加運転�
 - [会社の借入限度額はいくらか](/articles/article-kariire-gendogaku/)
 - [信用保証協会とは](/articles/article-shinyou-hoshou-kyoukai/)
 - [支払いが間に合わないときの対応](/articles/article-shiharai-maniawanai/)
+- [銀行へのリスケの相談](/articles/article-risuke-ginkou/)

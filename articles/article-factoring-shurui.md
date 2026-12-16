@@ -140,3 +140,4 @@ A: 金融庁は、貸金業に該当するかどうかはノンリコースの�
 - [2社間ファクタリングと3社間ファクタリングの違い](/articles/article-factoring-2sha-3sha/)
 - [一括ファクタリングと個別ファクタリングの違い](/articles/article-factoring-ikkatsu-kobetsu/)
 - [ノンリコース/リコースの違い](/articles/article-factoring-non-recourse/)
+- [ファクタリングの英語表記と契約用語の対訳](/articles/article-factoring-eigo/)

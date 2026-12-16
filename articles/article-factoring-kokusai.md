@@ -121,3 +121,4 @@ A: 当サイトの確認データでは、海外の輸入者あての売掛金�
 - [リバースファクタリングとは](/articles/article-factoring-reverse/)
 - [ファクタリングと民法466条の関係](/articles/article-factoring-minpou/)
 - [大口ファクタリング](/articles/article-factoring-ooguchi/)
+- [ファクタリングの英語表記と契約用語の対訳](/articles/article-factoring-eigo/)

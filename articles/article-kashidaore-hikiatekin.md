@@ -146,3 +146,4 @@ A: 個人事業主は所得税法の規定によります。この記事は法�
 - [ファクタリングの勘定科目・仕訳方法](/articles/article-factoring-kanjokamoku/)
 - [特別清算とは｜破産との違い](/articles/article-tokubetsu-seisan/)
 - [不良債権とは](/articles/article-furyou-saiken/)
+- [売掛金年齢表の作り方](/articles/article-urikakekin-nenreihyo/)

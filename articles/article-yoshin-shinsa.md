@@ -135,3 +135,4 @@ A: 取れます。商業登記法第10条により、何人も手数料を納付
 - [不良債権とは](/articles/article-furyou-saiken/)
 - [売掛保証（保証ファクタリング）の比較](/articles/article-urikake-hosho-hikaku/)
 - [手形サイトとは](/articles/article-tegata-site/)
+- [売掛金年齢表の作り方](/articles/article-urikakekin-nenreihyo/)

@@ -187,6 +187,8 @@ export const topics: Topic[] = [
           "article-ginkou-tanpo",
           "article-kariire-izondo",
           "article-nonbank-toha",
+          "article-tanki-choki-kariirekin",
+          "article-risuke-ginkou",
         ],
       },
       {
@@ -290,6 +292,7 @@ export const topics: Topic[] = [
           "article-factoring-shoufuri",
           "article-factoring-reverse",
           "article-factoring-kokusai",
+          "article-factoring-eigo",
         ],
       },
       {
@@ -335,6 +338,7 @@ export const topics: Topic[] = [
           "article-saiken-kaishu-bengoshi-hiyou",
           "article-furyou-saiken",
           "article-yoshin-shinsa",
+          "article-urikakekin-nenreihyo",
           "article-factoring-gaisha-tousan",
         ],
       },
@@ -358,6 +362,7 @@ export const topics: Topic[] = [
           "article-factoring-invoice-mitouroku",
           "article-factoring-kanjokamoku",
           "article-factoring-kessansho",
+          "article-keijo-rieki-minus",
           "article-factoring-houjinzei",
           "article-factoring-shouhizei",
           "article-factoring-inshizei",

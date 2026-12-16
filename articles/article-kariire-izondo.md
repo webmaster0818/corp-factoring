@@ -136,3 +136,4 @@ A: はい。短期借入金と長期借入金がどちらもなければ0%です
 - [銀行の格付けとは](/articles/article-ginkou-kakuzuke/)
 - [銀行の借り換え](/articles/article-ginkou-karikae/)
 - [資金繰りとは](/articles/article-shikinguri-toha/)
+- [短期借入金と長期借入金の違い](/articles/article-tanki-choki-kariirekin/)

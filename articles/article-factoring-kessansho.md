@@ -107,3 +107,4 @@ A: 1年に複数回利用すると、資金繰りが厳しいと見られる可�
 - [ファクタリング 仕訳](/articles/article-factoring-kanjokamoku/)
 - [ファクタリング 法人税](/articles/article-factoring-houjinzei/)
 - [ファクタリング キャッシュフロー](/articles/article-factoring-cash-flow/)
+- [経常利益がマイナスのときの原因の見分け方](/articles/article-keijo-rieki-minus/)
