@@ -163,7 +163,7 @@ export const HOURS_CHECKED_AT: { [slug: string]: string } = {
   "bizpay": "2026年11月26日",
   "chatwork-sakibarai": "2026年11月26日",
   "mufg-factor": "2026年12月15日",
-  "ricoh-lease": "2026年11月27日",
+  "ricoh-lease": "2026年12月16日",
   "medley": "2026年11月27日",
   // ▼ 2026年11月10日 追加分（新規掲載・各社公式サイトで確認）
   "sokuderu": "2026年12月6日",

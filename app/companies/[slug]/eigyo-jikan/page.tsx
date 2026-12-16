@@ -55,7 +55,7 @@ const PAGE_UPDATED_OVERRIDE: { [slug: string]: [string, string] } = {
   "bizpay": ["2026年11月26日", "2026-11-26"],
   "chatwork-sakibarai": ["2026年11月26日", "2026-11-26"],
   "mufg-factor": ["2026年12月15日", "2026-12-15"],
-  "ricoh-lease": ["2026年11月27日", "2026-11-27"],
+  "ricoh-lease": ["2026年12月16日", "2026-12-16"],
   "medley": ["2026年11月27日", "2026-11-27"],
   // 2026年11月10日 新規掲載
   "sokuderu": ["2026年12月6日", "2026-12-06"],
@@ -229,7 +229,9 @@ export default async function CompanyHoursPage({ params }: { params: Promise<{ s
       }`,
     },
     { question: `${company.name}に営業時間外に申し込んだ場合、どのように扱われますか？`, answer: offHoursAnswer },
-    { question: `${company.name}で即日入金を受けるにはいつ申し込めばよいですか？`, answer: sokujitsuAnswer },
+    hoursAnswer?.notSameDay
+      ? { question: `${company.name}は申し込んでからいつ使えますか？`, answer: hoursAnswer.notSameDay }
+      : { question: `${company.name}で即日入金を受けるにはいつ申し込めばよいですか？`, answer: sokujitsuAnswer },
   ].filter((f, i) => !hoursAnswer || i < hoursAnswer.faqs.length || !hoursAnswer.faqs.some((a) => sameTopic(a.question, f.question)));
 
   const compareRows = HOURS_COMPARE_POOL.filter((s) => s !== slug)
@@ -404,7 +406,9 @@ export default async function CompanyHoursPage({ params }: { params: Promise<{ s
                 受付時間は「{h.weekdays}」で、申込から契約までのオンライン完結は「{feeRow.online}」です。
               </p>
               <p className="mt-3 text-sm leading-relaxed text-gray-800">
-                {is24h
+                {hoursAnswer?.notSameDay
+                  ? hoursAnswer.notSameDay
+                  : is24h
                   ? "オンラインでの申込は時間帯を問わず可能と公式に表示されていますが、審査・契約の処理が何時から何時まで行われるかは公式サイトでは確認できませんでした。"
                   : hasMaintenance
                   ? "メンテナンスの時間を除いてオンラインで利用できる手続きの表示はありますが、審査・契約の処理が何時から何時まで行われるかは公式サイトでは確認できませんでした。"
@@ -416,11 +420,13 @@ export default async function CompanyHoursPage({ params }: { params: Promise<{ s
                   <Link href={`/companies/${slug}/shinsa/`} className="text-blue-600 underline">{company.name}の審査時間・必要書類 →</Link>
                 </p>
               )}
+              {!hoursAnswer?.notSameDay && (
               <p className="mt-3 text-sm leading-relaxed text-gray-800">
                 {cutoffDocumented
                   ? "即日扱いの締切時刻については、上の受付時間欄・注記に記載した公式表示をご確認ください。条件の詳細は、公式サイトにて直接ご確認ください。"
                   : `なお、即日扱いとなる申込の締切時刻は公式サイトでは確認できませんでした（${checkedAt}時点）。日程に余裕がない場合は、午前中など早い時間帯に申し込み、当日入金の可否を担当者に直接確認することをおすすめします。`}
               </p>
+              )}
             </>
           ) : (
             <p className="mt-3 text-sm leading-relaxed text-gray-800">
