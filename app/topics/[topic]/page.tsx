@@ -139,6 +139,52 @@ export default async function TopicPage({
 
       {/* Article groups */}
       <main className="max-w-6xl mx-auto px-4 sm:px-6 py-10">
+        {topic.summary && (
+          <section className="mb-12">
+            <h2 className="section-title section-title-sm mb-4">{topic.summary.heading}</h2>
+            <div className="overflow-x-auto">
+              <table className="w-full min-w-[640px] text-sm border border-gray-200">
+                <thead>
+                  <tr className="bg-gray-50 border-b-2 border-gray-200">
+                    {topic.summary.head.map((h) => (
+                      <th key={h} scope="col" className="px-3 py-2 text-left font-bold text-gray-700">{h}</th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {topic.summary.rows.map((r) => (
+                    <tr key={r.href} className="border-b border-gray-100 last:border-0 align-top">
+                      {r.cells.map((c, i) =>
+                        i === 0 ? (
+                          <th key={i} scope="row" className="px-3 py-2 text-left font-medium whitespace-nowrap">
+                            <Link href={r.href} className="text-blue-600 underline">{c}</Link>
+                          </th>
+                        ) : (
+                          <td key={i} className="px-3 py-2 text-gray-700 leading-relaxed">{c}</td>
+                        )
+                      )}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <ul className="list-disc pl-5 mt-4 space-y-1.5">
+              {topic.summary.points.map((t) => (
+                <li key={t} className="text-sm text-gray-800 leading-relaxed">{t}</li>
+              ))}
+            </ul>
+            <p className="mt-3 text-xs text-gray-500 leading-relaxed">
+              {topic.summary.note} 出典：
+              {topic.summary.sources.map((x, i) => (
+                <span key={x.url}>
+                  {i > 0 && "／"}
+                  <a href={x.url} target="_blank" rel="nofollow noopener" className="text-blue-600 underline">{x.label}</a>
+                </span>
+              ))}
+            </p>
+          </section>
+        )}
+
         {topic.groups.map((group) => (
           <section key={group.heading} className="mb-12">
             <h2 className="section-title section-title-sm mb-3">
