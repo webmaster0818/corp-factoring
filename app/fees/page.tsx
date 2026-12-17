@@ -178,7 +178,7 @@ export default async function FeesPage() {
                   <li><strong>含めていない会社：</strong>一律の率の会社（ペイトナー・ラボル・バイオン・Chatwork 先払い。いずれも一律10%）、公式内でページによって下限の表示が異なる会社（例：建設Payはサイトに1%〜、運営会社の自社サイトに2%〜）、率を公表していない会社、2社間の手数料の記載がない会社。</li>
                   <li><strong>確認日：</strong>{LOW_FEE2_CHECKED}に{LOW_FEE2.length}社の公式サイトで下限の表示を確認しました。2社間・3社間の欄は当サイトの記録（下の一覧と同じ）です。</li>
                   <li>区分の方法は「<Link href="/articles/article-factoring-koushiki-data/" className="text-blue-600 underline">ファクタリング会社59社の公式表示の集計</Link>」の表1（2社間手数料の下限の分布）と同じです。</li>
-                  <li>2026年12月10日に掲載した<Link href="/companies/faclabo/" className="text-blue-600 underline">FacLabo</Link>は{FEE_COMPANY_COUNT}社の集計に入れていません（公式のよくある質問では2社間10〜20%程度・3社間1〜9%程度が目安）。</li>
+                  <li>2026年12月10日に掲載した<Link href="/companies/faclabo/" className="text-blue-600 underline">FacLabo</Link>は、下の{FEE_COMPANY_COUNT}社の一覧にも59社の集計にも入れていません（公式のよくある質問では2社間10〜20%程度・3社間1〜9%程度が目安）。</li>
                   <li>2026年12月14日に掲載した5社（<Link href="/companies/nihon-shikin-shien/" className="text-blue-600 underline">日本資金支援センター</Link>・<Link href="/companies/sankyo-service/" className="text-blue-600 underline">三共サービス</Link>・<Link href="/companies/fiks/" className="text-blue-600 underline">FIKS</Link>・<Link href="/companies/kyoei-support/" className="text-blue-600 underline">共栄サポート</Link>・<Link href="/companies/sokumo/" className="text-blue-600 underline">SoKuMo</Link>）は、下の一覧には載せていますが、この表と59社の集計には入れていません（公式表示の2社間の下限はSoKuMoが1%〜、日本資金支援センター・FIKS・共栄サポートが2%〜、三共サービスが8%〜。2026年12月14日確認）。</li>
                 </ul>
               </div>
@@ -284,7 +284,7 @@ export default async function FeesPage() {
                     <h3 className="font-bold text-blue-700 mb-3 text-xl">2社間ファクタリング</h3>
                     <p className="text-sm text-gray-700 mb-2">売掛先に知らせずに、利用者とファクタリング会社の2社で契約する方式です。</p>
                     <ul className="space-y-1.5 text-sm text-gray-700 list-disc pl-5">
-                      <li>掲載59社のうち、2社間に対応すると公式に記載している会社は50社</li>
+                      <li>2026年11月10日時点の掲載59社のうち、2社間に対応すると公式に記載している会社は50社</li>
                       <li>2社間手数料の下限の率を公表している32社のうち、12社が2%未満、7社が5%以上</li>
                     </ul>
                   </div>
@@ -292,7 +292,7 @@ export default async function FeesPage() {
                     <h3 className="font-bold text-green-700 mb-3 text-xl">3社間ファクタリング</h3>
                     <p className="text-sm text-gray-700 mb-2">売掛先の承諾を得て、売掛先から直接ファクタリング会社に支払ってもらう方式です。売掛先に利用が知られます。</p>
                     <ul className="space-y-1.5 text-sm text-gray-700 list-disc pl-5">
-                      <li>掲載59社のうち、3社間に対応すると公式に記載している会社は37社、そのうち3社間の率を数字で示している会社は18社</li>
+                      <li>2026年11月10日時点の掲載59社のうち、3社間に対応すると公式に記載している会社は37社、そのうち3社間の率を数字で示している会社は18社</li>
                       <li>2社間・3社間の両方の下限を数字で示している12社では、3社間の下限が2社間より低い会社が9社、同じ会社が3社、高い会社は0社</li>
                     </ul>
                   </div>

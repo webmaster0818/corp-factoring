@@ -5,7 +5,7 @@ import { Footer } from "@/components/Footer";
 
 // felmat 12032 FacLabo（ファクラボ）。2026-12-10 tomomi-2 1580457876936196127・MediaXAI 1580464781876527125（架空情報は載せない）。
 // 公式サイト faclabo.net（1ページの LP）で確かめた事実だけ（asp-handoff/faclabo_facts_20261210.md）。公式に無い項目は「記載なし」。
-// 掲載59社の集計（feeIndex・条件別の表・記事の社数）には入れていない個別ページ。
+// 掲載64社の集計（feeIndex・条件別の表・記事の社数）には入れていない個別ページ。
 const UPDATED = "2026年12月10日";
 const AFF_TEXT = "<a href=\"https://t.felmat.net/fmcl?ak=Y12032T.1.S1655212.D138031N\" target=\"_blank\" rel=\"nofollow noopener\">法人特化型ファクタリングサービス【FacLabo（ファクラボ）】</a><img src=\"https://t.felmat.net/fmimp/Y12032T.S1655212.D138031N\" width=\"1\" height=\"1\" alt=\"\" style=\"border:none;\" />";
 const AFF_BANNER = "<a href=\"https://t.felmat.net/fmcl?ak=Y12032T.1.A1660327.D138031N\" target=\"_blank\" rel=\"nofollow noopener\"><img src=\"https://t.felmat.net/fmimg/Y12032T.A1660327.D138031N\" width=\"300\" height=\"250\" alt=\"\" border=\"0\" /></a>";
@@ -127,7 +127,7 @@ export default function FacLaboPage() {
           </div>
         </section>
         <section className="mb-6 rounded-md border border-line bg-soft p-5">
-          <p className="mb-3">このページの FacLabo は、当サイトの比較表・手数料一覧（掲載59社の集計）にはまだ入っていません。ほかの会社の公式の手数料は <Link href="/fees/" className="text-blue-700 underline">手数料の比較（59社の公式表示）</Link> で確認できます。</p>
+          <p className="mb-3">このページの FacLabo は、当サイトの比較表・手数料一覧（掲載64社の集計）にはまだ入っていません。ほかの会社の公式の手数料は <Link href="/fees/" className="text-blue-700 underline">手数料の比較（64社の公式表示）</Link> で確認できます。</p>
           <div className="a8-cta" dangerouslySetInnerHTML={{ __html: AFF_TEXT }} />
         </section>
       </main>

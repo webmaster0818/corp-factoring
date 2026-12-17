@@ -354,7 +354,7 @@ A: 金融庁は、年109.5％を超える利息の契約をした場合、「消
 
 - [ファクタリングとは｜仕組み・手数料・メリット・デメリットを初めての方向けに解説](/articles/article-factoring-toha/)
 - [ファクタリングのメリット・デメリット｜利用に適した人・適さない人を解説](/articles/article-factoring-merit-demerit/)
-- [ファクタリング手数料の相場と安い会社（59社の比較）](/fees/)
+- [ファクタリング手数料の相場と安い会社（64社の比較）](/fees/)
 - [ファクタリングの審査基準と落ちる理由7選](/articles/article-factoring-shinsa/)
 - [ファクタリングの口コミ・評判｜主要9社の口コミ件数を3つの掲載先で比較](/articles/article-factoring-kuchikomi/)
 - [個人事業主の資金調達と融資（公庫・制度融資・補助金）](/articles/article-kojin-shikin-chotatsu/)

@@ -521,7 +521,7 @@
 - [ファクタリング土日対応おすすめ5選](/articles/article-factoring-donichi/)
 - [ファクタリングとは？仕組み・手数料・メリデメ解説](/articles/article-factoring-toha/)
 - [ファクタリング会社おすすめ比較15選](/)
-- [ファクタリング手数料の相場と安い会社（59社の比較）](/fees/)
+- [ファクタリング手数料の相場と安い会社（64社の比較）](/fees/)
 - [ファクタリングの審査基準と落ちる理由7選](/articles/article-factoring-shinsa/)
 - [請求書買取サービスおすすめ10選](/articles/article-seikyusho-kaitori/)
 - [フリーランスの資金繰り改善ガイド](/articles/article-freelance-shikin/)

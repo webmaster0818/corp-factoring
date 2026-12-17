@@ -125,6 +125,8 @@ export default async function ArticlePage({
     jbl: ["JBL", "売掛金PAY"],
   };
   const articleText = article ? article.content.replace(/<[^>]+>/g, " ") : "";
+  // 「59社」は2026年11月10日時点の集計の母数。リンク文言だけに出る記事には時点の注記を出さない
+  const usesSurvey59 = article ? article.content.replace(/<a\b[^>]*>[\s\S]*?<\/a>/g, " ").replace(/<[^>]+>/g, " ").includes("59社") : false;
   const mentionedCompanies = article
     ? factoringCompanies.filter((c) => {
         const words = MENTION_ALIASES[c.slug] ?? [c.name];
@@ -187,6 +189,11 @@ export default async function ArticlePage({
               </span>
             )}
           </div>
+          {usesSurvey59 && (
+            <p className="mt-4 text-xs leading-relaxed text-gray-600">
+              本文の「59社」の集計は、2026年11月10日時点の掲載会社を数えたものです。2026年12月14日に掲載した5社（日本資金支援センター・三共サービス・FIKS・共栄サポート・SoKuMo）は、59社の集計に入れていません。現在の掲載{FEE_COMPANY_COUNT}社の公式表示は<Link href="/fees/" className="text-blue-600 underline">手数料の比較</Link>で確認できます。
+            </p>
+          )}
         </div>
       </header>
 

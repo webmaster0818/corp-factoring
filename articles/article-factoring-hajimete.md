@@ -258,6 +258,6 @@ A. 2社間ファクタリングであれば、取引先への通知はありま�
 
 - [ファクタリングとは？仕組みをわかりやすく解説](/articles/article-factoring-toha/)
 - [ファクタリング会社おすすめ比較15選](/)
-- [ファクタリング手数料の相場と安い会社（59社の比較）](/fees/)
+- [ファクタリング手数料の相場と安い会社（64社の比較）](/fees/)
 - [ファクタリングの審査基準と通過率を上げるポイント](/articles/article-factoring-shinsa/)
 - [ファクタリングのメリット・デメリット解説](/articles/article-factoring-merit-demerit/)

@@ -252,7 +252,7 @@ A: 当サイトの確認では、ファクタリングZERO（「【営業時間�
 - [ファクタリングとは？仕組みをわかりやすく解説](/articles/article-factoring-toha/)
 - [ファクタリング即日おすすめ15選](/articles/article-factoring-sokujitsu/)
 - [ファクタリング会社おすすめ比較15選](/)
-- [ファクタリング手数料の相場と安い会社（59社の比較）](/fees/)
+- [ファクタリング手数料の相場と安い会社（64社の比較）](/fees/)
 - [ファクタリングの審査基準と落ちる理由7選](/articles/article-factoring-shinsa/)
 - [ファクタリングの入金時間](/articles/article-factoring-nyuukin-jikan/)
 - [夜間・24時間でファクタリングの入金は受けられる？](/articles/article-factoring-24jikan-yakan/)

@@ -381,7 +381,7 @@ Webデザイナーが、A社に50万円の請求書を発行したとします�
 以下の記事もあわせてご覧ください。
 
 - [ファクタリング会社おすすめ比較15選](/)
-- [ファクタリング手数料の相場と安い会社（59社の比較）](/fees/)
+- [ファクタリング手数料の相場と安い会社（64社の比較）](/fees/)
 - [ファクタリング即日おすすめ15選](/articles/article-factoring-sokujitsu/)
 - [ファクタリングのメリット・デメリットガイド](/articles/article-factoring-merit-demerit/)
 - [個人事業主向けファクタリングおすすめ14選](/articles/article-factoring-kojin-jigyonushi/)
