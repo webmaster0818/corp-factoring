@@ -135,3 +135,4 @@ A: 中小企業投資促進税制と経営強化税制は、新品の設備が�
 - [銀行融資の担保](/articles/article-ginkou-tanpo/)
 - [借入の利息の計算方法](/articles/article-kariire-risoku-keisan/)
 - [会社の借入限度額はいくらか](/articles/article-kariire-gendogaku/)
+- [創業の資金調達：法人の借入と出資の違い](/articles/article-sogyo-shikin-chotatsu/)

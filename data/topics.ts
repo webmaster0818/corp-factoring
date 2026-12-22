@@ -206,6 +206,7 @@ export const topics: Topic[] = [
         slugs: [
           "article-kojin-shikin-chotatsu",
           "article-sogyo-yushi",
+          "article-sogyo-shikin-chotatsu",
           "article-kariire-risoku-keisan",
           "article-proper-yushi",
           "article-touza-kashikoshi",

@@ -218,3 +218,4 @@ A: インボイスPayは設立1年未満などの信用判断が非常に厳し�
 - [法人向けファクタリング](/)
 - [決算書不要のファクタリング](/articles/article-factoring-kessansho-fuyou/)
 - [創業融資と開業資金](/articles/article-sogyo-yushi/)
+- [創業の資金調達：法人の借入と出資の違い](/articles/article-sogyo-shikin-chotatsu/)
