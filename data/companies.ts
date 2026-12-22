@@ -49,6 +49,7 @@ export interface FactoringCompany {
   url: string;
   affiliateUrl?: string; // アフィリエイトリンク（設定時はCTAがこちらを優先・rel="sponsored nofollow"）
   a8Html?: string; // A8 のテキストリンク（<a>＋1×1 <img>）。A8 規約で改変禁止のため発行されたまま入れ、CTA はボタンの代わりにこれを表示する
+  adNote?: string; // 広告リンクの申込条件（広告主の指定文）。CTA ボタンのすぐ下に表示する
   affiliateImpUrl?: string; // ASP の表示計測用 1×1 画像（felmat の fmimp など・発行されたまま）
   category: string[];
   strengths?: string[];
@@ -674,7 +675,9 @@ export const factoringCompanies: FactoringCompany[] = [
     },
     requiredDocuments: ["通帳コピー", "請求書", "発注書・納品書", "決算書（直近二期分・契約前の最終確認時）", "取引先との基本契約書（契約前の最終確認時・無い場合は相談）"],
     url: "https://no1service.co.jp/",
-    // 2026-11-12 A8.net の掲載停止依頼（No.1 の法人向けファクタリング 11/30 18:00 終了）を受けて計測リンクを外した
+    // A8 s00000020552001（即日資金調達可能なファクタリングサービス・法人のみ・提携中）。11/30 に終了したのは別プログラム s00000020552005。2026-12-23 に再設置
+    a8Html: "<a href=\"https://px.a8.net/svt/ejp?a8mat=4B650J+37ICMI+4EKW+5YJRM\" rel=\"nofollow\">ファクタリングなら株式会社No.1</a>  <img border=\"0\" width=\"1\" height=\"1\" src=\"https://www18.a8.net/0.gif?a8mat=4B650J+37ICMI+4EKW+5YJRM\" alt=\"\">",
+    adNote: "広告経由のお申し込みは、100万円以上の資金調達をご希望の法人様が対象です",
     category: ["手数料安い", "即日"]
   },
   {

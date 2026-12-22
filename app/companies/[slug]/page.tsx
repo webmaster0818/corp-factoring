@@ -403,6 +403,9 @@ export default function CompanyPage({
               無料診断ツール
             </Link>
           </div>
+          {company.adNote && (
+            <p className="mt-3 text-sm text-gray-700 leading-relaxed">※ {company.adNote}</p>
+          )}
         </div>
 
       </div>
@@ -1362,6 +1365,9 @@ export default function CompanyPage({
               無料診断ツール
             </Link>
           </div>
+          {company.adNote && (
+            <p className="mt-4 text-sm text-blue-100 leading-relaxed">※ {company.adNote}</p>
+          )}
         </div>
 
         {/* 関連コラム */}
