@@ -3,6 +3,7 @@ import { FEE_COMPANY_COUNT } from "@/data/feeIndex";
 import type { Metadata } from "next";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
+import { PickupPr, PICKUP_ARTICLE_SLUGS } from "@/components/PickupPr";
 import { getAllArticleSlugs, getArticleBySlug, getAllArticles } from "@/lib/articles";
 import { factoringCompanies, feeRange } from "@/data/companies";
 import { getTopicForArticle, getRelatedSlugs } from "@/data/topics";
@@ -200,6 +201,7 @@ export default async function ArticlePage({
       {/* Article Content */}
       <main className="max-w-4xl mx-auto px-4 sm:px-6 pt-6 sm:pt-8 pb-10">
         <article>
+          {PICKUP_ARTICLE_SLUGS.includes(slug) && <PickupPr className="mb-8" />}
           <ConditionTable articleSlug={slug} />
 
           <div

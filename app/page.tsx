@@ -8,6 +8,7 @@ import { DiagnosisTool } from "@/components/DiagnosisTool";
 import { FeeSimulator } from "@/components/FeeSimulator";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
+import { PickupPr } from "@/components/PickupPr";
 import { factoringCompanies, feeRange } from "@/data/companies";
 import { getRealRating } from "@/data/realRatings";
 import { Button } from "@/components/ui/button";
@@ -101,6 +102,13 @@ export default async function Home() {
           </div>
         </div>
       </nav>
+
+      {/* ピックアップ掲載（PR 枠・ランキングとは別） */}
+      <div className="bg-soft border-b border-line">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 py-4">
+          <PickupPr />
+        </div>
+      </div>
 
       {/* Hero（写真なし・文字と比較カードで構成） */}
       <section className="hero-grid border-b border-line">
