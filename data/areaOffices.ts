@@ -65,7 +65,7 @@ const tokyo: AreaCompanyEntry[] = [
   { slug: "minna-factoring", offices: [{ label: "住所（運営会社 株式会社チェンジ）", address: "東京都中央区 日本橋室町一丁目１１番１２号", group: "head", sourceUrl: "https://change-corp.jp/company/" }], note: "運営会社は公式サイト下部の「運営会社」リンク先（change-corp.jp）で確認" },
   { slug: "yen-today", offices: [{ label: "所在地", address: "東京都品川区上大崎3丁目14番34号プラスワン402", group: "head", sourceUrl: "https://www.yen-today.jp/company.php?ytid=0" }] },
   { slug: "ebank", offices: [{ label: "所在地", address: "〒170-0014 東京都千代田区神田小川町2-3-7-6F", group: "head", sourceUrl: "https://tomodachi-my.com/company/" }] },
-  { slug: "invoice-factor", offices: [{ label: "所在地（株式会社アクシアプラス）", address: "〒170-0014 東京都千代田区神田小川町2-3-7-6F", group: "head", sourceUrl: "https://invoice-factor.jp/lp/company.html" }] },
+  { slug: "invoice-factor", offices: [{ label: "所在地（株式会社アクシアプラス）", address: "〒101-0052 東京都千代田区神田小川町2-3-7-6F", group: "head", sourceUrl: "https://invoice-factor.jp/lp/company.html" }] },
   { slug: "no1", offices: [{ label: "東京本社", address: "〒170-0013 東京都豊島区東池袋1-18-1 Hareza Tower 20F", group: "head", sourceUrl: "https://no1service.co.jp/company/" }] },
   { slug: "ace-trust", offices: [{ label: "所在地", address: "〒105-0003 東京都港区西新橋二丁目６番１号 第二菊家ビル４階", group: "head", sourceUrl: "https://ace-trust.com/company/" }] },
   { slug: "factor-plan", offices: [{ label: "会社所在地（株式会社ワイズコーポレーション）", address: "東京都豊島区池袋2-50-9 第三共立ビル3F", group: "head", sourceUrl: "https://factorplan.net/company.php" }] },
