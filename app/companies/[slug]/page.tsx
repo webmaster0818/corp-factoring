@@ -58,8 +58,8 @@ export async function generateStaticParams() {
   }));
 }
 
-// 口コミの件数・傾向を companyLead の節で出している会社（下の一覧は公式の記載だけなので「良い評判の傾向」と書かない）
-const REVIEWS_IN_LEAD = ["nihon-shikin-shien", "sankyo-service", "fiks", "kyoei-support", "sokumo", "jbl", "three-s", "levanta", "rfd", "factors", "progress", "mufg-factor", "paytoday"];
+// 口コミの件数・傾向を companyLead の節で出している会社と、口コミを掲載していないことを冒頭に書いた会社（下の一覧は公式の記載だけなので「良い評判の傾向」と書かない）
+const REVIEWS_IN_LEAD = ["nihon-shikin-shien", "sankyo-service", "fiks", "kyoei-support", "sokumo", "jbl", "three-s", "levanta", "rfd", "factors", "progress", "mufg-factor", "paytoday", "sokuderu"];
 
 export async function generateMetadata({
   params,
