@@ -50,7 +50,7 @@ export function ReviewSection({ companyName, realRating, pros, cons, officialOnl
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <div>
-              <h3 className="font-bold text-green-700 mb-3">{officialOnly ? "公式の記載から見た良い点" : "良い評判の傾向"}</h3>
+              <h3 className="font-bold text-green-700 mb-3">{officialOnly ? "公式の記載から見た良い点" : "サービスの特徴（良い点）"}</h3>
               <ul className="space-y-2">
                 {pros.map((p, i) => (
                   <li key={i} className="text-sm text-gray-700 flex gap-2">
