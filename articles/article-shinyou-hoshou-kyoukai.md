@@ -151,3 +151,4 @@ A: 原則として、事業を営んでいる都道府県または市を管轄�
 - [創業融資と開業資金｜日本公庫・自治体の制度融資](/articles/article-sogyo-yushi/)
 - [貸倒引当金とは](/articles/article-kashidaore-hikiatekin/)
 - [プロパー融資とは｜保証付き融資との違い](/articles/article-proper-yushi/)
+- [事業承継の融資：信用保証7制度の違い](/articles/article-jigyo-shokei-yushi/)

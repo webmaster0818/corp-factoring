@@ -207,6 +207,7 @@ export const topics: Topic[] = [
           "article-kojin-shikin-chotatsu",
           "article-sogyo-yushi",
           "article-sogyo-shikin-chotatsu",
+          "article-jigyo-shokei-yushi",
           "article-kariire-risoku-keisan",
           "article-proper-yushi",
           "article-touza-kashikoshi",

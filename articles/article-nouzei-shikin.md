@@ -128,3 +128,4 @@ A: 使い道と返済の方法を示して相談できます。納付書や申�
 - [賞与資金の準備](/articles/article-shouyo-shikin/)
 - [資金繰りとは](/articles/article-shikinguri-toha/)
 - [ファクタリングの消費税の扱い](/articles/article-factoring-shouhizei/)
+- [事業承継の融資：信用保証7制度の違い](/articles/article-jigyo-shokei-yushi/)
