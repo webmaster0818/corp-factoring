@@ -93,7 +93,7 @@ export default async function CompanyScreeningPage({ params }: { params: Promise
   const faqs = [
     { question: `${company.name}の審査にかかる時間は？`, answer: ov ? ov.timeFaqAnswer : timeFacts.length ? timeFacts.map((f) => `${f.label}：${f.value}`).join("。") + `（${ev.checkedAt}確認）` : `${company.name}の審査時間は、公式サイトで確認できた範囲では明示されていません。最短入金の公式表示は「${row.speed}」です。` },
     { question: `${company.name}の審査に必要な書類は？`, answer: docText ? `公式表示では「${docText}」です（${docFacts.map((f) => f.source).join("／")}）。審査の状況によって追加の書類を求められる場合があります。` : `${company.name}の必要書類は、公式サイトで確認できた範囲では明示されていません。申込前に問い合わせて確認してください。` },
-    { question: `個人事業主でも${company.name}の審査を受けられますか？`, answer: ov?.kojinFaqAnswer ?? `${company.name}の対象は、公式表示で「${row.target}」です（${ev.checkedAt}確認）。` },
+    { question: `個人事業主でも${company.name}の審査を受けられますか？`, answer: ov?.kojinFaqAnswer ?? `${company.name}の対象は、公式表示で「${row.target}」です（${row.targetCheckedAt ?? ev.checkedAt}確認）。` },
     {
       question: `${company.name}の審査に落ちたらどうすればよいですか？`,
       answer: `ファクタリングの審査では、利用者本人よりも売掛先（請求書の支払い元）の信用力と、請求書の取引の実在性が重く見られるのが一般的です。断られた場合は、別の売掛先の請求書で申し込む、3社間ファクタリングを検討する、対象や金額の条件が合う別の会社に申し込む、といった方法があります。同じ請求書を複数の会社に同時に譲渡することはできません。`,
