@@ -7,6 +7,9 @@ const FIRST = 10;
 // data/conditionFacts.ts の公式の記載を使う表（行ごとに確認日を出す）
 const FACT_KEYS = ["donichi", "kessansho", "kakutei", "touki", "docs", "shinryou", "kaigo"];
 
+// 2026年12月14日に掲載した5社。本文と図の「59社」の集計（2026年11月10日時点）に入っていない
+const ADDED_202612 = ["nihon-shikin-shien", "sankyo-service", "fiks", "kyoei-support", "sokumo"];
+
 function RowsTable({ def, rows }: { def: ConditionDef; rows: FeeIndexRow[] }) {
   return (
       <div className="mt-3 overflow-x-auto">
@@ -53,6 +56,7 @@ export function ConditionTable({ articleSlug }: { articleSlug: string }) {
         </details>
       )}
       <p className="mt-2 text-xs leading-relaxed text-gray-500">
+        {(FACT_KEYS.includes(def.key) || def.key === "sansha") && rows.some((r) => ADDED_202612.includes(r.slug)) && <>※この表には、2026年12月に掲載した会社（{rows.filter((r) => ADDED_202612.includes(r.slug)).map((r) => r.name.split("（")[0]).join("・")}）を含みます。本文と図の「59社」の集計（2026年11月10日時点）には含みません。<br /></>}
         {FACT_KEYS.includes(def.key)
           ? <>※公式の記載と確認日は各行に記載しています。手数料・最短入金は当サイトが各社の公式サイトで確認した値です（<Link href="/fees/" className="text-blue-600 underline">手数料比較</Link>に確認日を記載）。</>
           : <>※当サイトが各社の公式サイトで確認した値です（基準日{feeCheckedAt}、その後に再確認した会社は<Link href="/fees/" className="text-blue-600 underline">手数料比較</Link>に確認日を記載）。掲載会社が増えると、この表にも自動で追加されます。</>}
