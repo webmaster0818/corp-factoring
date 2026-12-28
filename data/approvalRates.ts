@@ -13,7 +13,7 @@ export interface ApprovalRate {
 export const approvalRates: { [slug: string]: ApprovalRate } = {
   "try": { value: 97, label: "97%", sourceUrl: "https://www.factoring-try-sko.co.jp/", checkedAt: "2026年11月15日" },
   "trust-gateway": { value: 93.8, label: "93.8%（直近30日平均）", sourceUrl: "https://trustgateway.co.jp/", checkedAt: "2026年11月6日" },
-  "accel-factor": { value: 93, label: "93%超", sourceUrl: "https://accelfacter.co.jp/column/factoring/merit-demerit/", checkedAt: "2026年11月6日" },
+  "accel-factor": { value: 93.3, label: "93.3%", sourceUrl: "https://accelfacter.co.jp/service/encashment.php", checkedAt: "2026年12月28日" },
   "best-factor": { value: 92.2, label: "92.2%", sourceUrl: "https://bestfactor.jp/", checkedAt: "2026年11月6日" },
   "mentor-capital": { value: 92, label: "92%（2023年1月〜12月実績）", sourceUrl: "https://mentor-capital.jp/", checkedAt: "2026年11月6日" },
   "urikakedo": { value: 92, label: "92%超", sourceUrl: "https://urikakedo.com/question", checkedAt: "2026年11月6日" },

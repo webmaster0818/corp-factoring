@@ -91,7 +91,7 @@
 
 ## 審査通過率の公表状況
 
-審査の基準や通過率は会社ごとに異なり、通過率を公表している会社は一部です（例：アクセルファクター 93%超（[公式コラム](https://accelfacter.co.jp/column/factoring/merit-demerit/)）・ベストファクター 92.2%（[公式](https://bestfactor.jp/)）。2026年11月6日確認）。通過率の表示の読み方は[ファクタリングの審査基準](/articles/article-factoring-shinsa/)の「審査通過率を公式に表示している会社」でご案内しています。
+審査の基準や通過率は会社ごとに異なり、通過率を公表している会社は一部です（例：アクセルファクター 93.3%（[公式サービスページ](https://accelfacter.co.jp/service/encashment.php)・2026年12月28日確認）・ベストファクター 92.2%（[公式](https://bestfactor.jp/)・2026年11月6日確認））。通過率の表示の読み方は[ファクタリングの審査基準](/articles/article-factoring-shinsa/)の「審査通過率を公式に表示している会社」でご案内しています。
 
 ---
 
