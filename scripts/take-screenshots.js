@@ -1,3 +1,4 @@
+console.error('停止中（2026-12-30）：外部サイトをブラウザ名・headless・Internet Archive で開くため（relay 1587610165748699339）。外部は tools/fetch/fetch.py だけを使う。403・503・ボット確認画面・規約の禁止にあたったら終わり'); process.exit(1);
 const { chromium } = require('playwright');
 const path = require('path');
 
