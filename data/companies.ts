@@ -2138,7 +2138,6 @@ export const factoringCompanies: FactoringCompany[] = [
     },
     requiredDocuments: ["通帳の写し", "請求書", "決算書", "代表者の身分証明書"],
     url: "https://www.jps-tokyo.co.jp/",
-    a8Html: "<a href=\"https://px.a8.net/svt/ejp?a8mat=4B650J+4EYZSA+5RPI+5YRHE\" rel=\"nofollow\">【JPS】</a>  <img border=\"0\" width=\"1\" height=\"1\" src=\"https://www15.a8.net/0.gif?a8mat=4B650J+4EYZSA+5RPI+5YRHE\" alt=\"\">",
     category: ["法人専用", "即日"]
   },
   {
