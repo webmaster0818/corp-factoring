@@ -29,6 +29,7 @@ const NAME_ALIAS: { [slug: string]: string } = {
   "support-kinyu": "日本中小企業金融サポート機構（ファクトル）",
   ququmo: "QuQuMo（ククモ）",
   msfj: "MSFJ（エムエスエフジェイ）",
+  freenance: "FREENANCE（フリーナンス）",
 };
 // 営業時間を再確認したページは最終確認日も更新する
 const PAGE_UPDATED_OVERRIDE: { [slug: string]: [string, string] } = {
