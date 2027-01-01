@@ -403,7 +403,7 @@ export const factoringCompanies: FactoringCompany[] = [
       "2009年設立（公式の会社概要）",
       "3社間ファクタリング対応",
       "最大3億円まで対応",
-      "面談はオンライン（Zoom）・対面・出張から選べる。オンライン完結型は DocuSign の電子サインで実印不要（公式）", // top-management.co.jp/flow/・/service/online（2026年11月30日確認）
+      "面談はオンライン（Google Meet が基本。Zoom も可）・対面・出張から選べる。オンライン完結型は DocuSign の電子サインで実印不要（公式）", // top-management.co.jp/flow/・/service/online（2026年11月30日確認）
       "見積書・受注書・発注書での資金化に対応（公式）",
       "全てノンリコース契約、売買手数料以外の費用なし（公式FAQ）" // top-management.co.jp/faq/（2026年11月30日確認）
     ],
